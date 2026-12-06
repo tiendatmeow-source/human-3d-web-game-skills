@@ -450,3 +450,6 @@ To make an agent write clean by default, not only when you invoke `/humanizer`, 
 - Game text goes to `game-humanizer` first — it knows game-specific tells (placeholder lore, manual-style tutorials, config-panel UI, generic fantasy naming). Use THIS skill for general prose outside the game (blogs, emails, docs).
 - Prefer one humanizer per text, then verify with `humanizer-score` (0–100, aim for 70+). Facts always beat style: never invent, never lose a claim.
 - For the game itself (art, feel, design), `human-game-craft` governs — text polish alone cannot save an AI-looking game.
+
+### Rigor layer (v3)
+- `zero-guesswork` is mandatory on every task touching this skill: never guess (verify APIs against the installed version, read project facts, ask when the answer changes the outcome), never half-do a detail (walk its `references/easy-to-miss-details.md` for every surface touched), verify the REAL game with `zero-guesswork`'s Playwright screenshots during the build — not only at the end — and fix every console error and warning the moment it appears. Today's warning is tomorrow's bug.

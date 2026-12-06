@@ -217,3 +217,6 @@ Last verified: 2026-11-30 against Phaser 4.2.1 (npm `latest`, published 2026-07-
 - Entry point is `game-router`; load this skill when the router names you. Stay on the project's pinned engine version (Three.js r186+ APIs: `outputColorSpace`, `three/addons`, `Timer`).
 - Code produced here obeys pack version discipline: one `setAnimationLoop`, delta-time motion, dispose on removal, pixelRatio capped at 2.
 - Any player-visible scene change must later survive the Human Review in `human-game-craft`; any string a player reads must pass `game-humanizer`.
+
+### Rigor layer (v3)
+- `zero-guesswork` is mandatory on every task touching this skill: never guess (verify APIs against the installed version, read project facts, ask when the answer changes the outcome), never half-do a detail (walk its `references/easy-to-miss-details.md` for every surface touched), verify the REAL game with `zero-guesswork`'s Playwright screenshots during the build — not only at the end — and fix every console error and warning the moment it appears. Today's warning is tomorrow's bug.

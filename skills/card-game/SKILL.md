@@ -168,3 +168,6 @@ Last verified: 2026-11-11.
 - Entry point is `game-router`. Treat this genre template as defaults, not destiny: `human-game-craft` overrides uniformity (seeded variation, palette, one memorable set-piece per run/level).
 - Genre naming, tutorial text, quest/brief text, and store copy pass `game-humanizer` — genre clichés ("Eldoria", "an ancient evil") are tells to rewrite.
 - Ship gate: playable → Human Review → text pass → QA evidence (`playwright-game-testing`).
+
+### Rigor layer (v3)
+- `zero-guesswork` is mandatory on every task touching this skill: never guess (verify APIs against the installed version, read project facts, ask when the answer changes the outcome), never half-do a detail (walk its `references/easy-to-miss-details.md` for every surface touched), verify the REAL game with `zero-guesswork`'s Playwright screenshots during the build — not only at the end — and fix every console error and warning the moment it appears. Today's warning is tomorrow's bug.

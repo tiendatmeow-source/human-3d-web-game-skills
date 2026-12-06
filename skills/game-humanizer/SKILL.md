@@ -102,3 +102,6 @@ More in `references/cookbook.md` (12 pairs across UI/tutorial/dialogue/items/sto
 - This skill IS the human layer for everything the player reads. `game-router` loads it on any player-facing text; `human-game-craft` routes its Q9 findings here.
 - Deterministic check first (`scripts/tell_scan.py`), judgement pass second, verify with `humanizer-score` (aim 70+) — never one without the method.
 - General prose outside the game goes to `humanizer` / `humanizer-voices`; this skill owns game strings only.
+
+### Rigor layer (v3)
+- `zero-guesswork` is mandatory on every task touching this skill: never guess (verify APIs against the installed version, read project facts, ask when the answer changes the outcome), never half-do a detail (walk its `references/easy-to-miss-details.md` for every surface touched), verify the REAL game with `zero-guesswork`'s Playwright screenshots during the build — not only at the end — and fix every console error and warning the moment it appears. Today's warning is tomorrow's bug.

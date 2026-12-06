@@ -202,3 +202,6 @@ Last verified: 2026-11-30.
 - Entry point is `game-router`. This is a player-visible discipline: whatever it produces is judged by `human-game-craft`, not only by "it works".
 - Anti-tell rules apply (no uniform placement, no default materials, no flat lighting, no feature-checklist design); variation and intent beat volume.
 - Every player-facing string created here (UI labels, level names, hints) must pass `game-humanizer` before the task is done.
+
+### Rigor layer (v3)
+- `zero-guesswork` is mandatory on every task touching this skill: never guess (verify APIs against the installed version, read project facts, ask when the answer changes the outcome), never half-do a detail (walk its `references/easy-to-miss-details.md` for every surface touched), verify the REAL game with `zero-guesswork`'s Playwright screenshots during the build — not only at the end — and fix every console error and warning the moment it appears. Today's warning is tomorrow's bug.

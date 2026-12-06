@@ -4,13 +4,13 @@
     "name": "human-3d-web-game-skills"
   },
   "metadata": {
-    "description": "70 Agent Skills to build beautiful, human-crafted 3D web games: Three.js/React Three Fiber/Phaser/PixiJS engine skills, AAA game skills, genres, QA — always paired with a human layer (human-game-craft + game-humanizer) so output plays well and reads like a person made it."
+    "description": "71 Agent Skills to build beautiful, human-crafted, zero-defect 3D web games: Three.js/React Three Fiber/Phaser/PixiJS engine skills, AAA game skills, genres, QA — always paired with the human layer (human-game-craft + game-humanizer) and the rigor layer (zero-guesswork: verify, don't guess; finish every detail; Playwright screenshots of the real game; fix every error and warning immediately)."
   },
   "plugins": [
     {
       "name": "gamecraft",
       "source": "./",
-      "description": "Everything: game-router orchestrator, the human layer (human-game-craft, game-humanizer, humanizer suite), Three.js/Phaser/PixiJS engine skills, AAA game skills, disciplines, genres, and workflows.",
+      "description": "Everything: game-router orchestrator, human layer (human-game-craft, game-humanizer, humanizer suite), rigor layer (zero-guesswork), engine/AAA/discipline/genre/workflow skills.",
       "strict": false,
       "skills": [
         "./skills/ai-behavior-trees-utility-ai",
@@ -82,18 +82,20 @@
         "./skills/tower-defense",
         "./skills/tower-defense-3d",
         "./skills/vibe-game-workflow",
-        "./skills/visual-novel"
+        "./skills/visual-novel",
+        "./skills/zero-guesswork"
       ]
     },
     {
       "name": "gamecraft-human",
       "source": "./",
-      "description": "Human layer only: game-router, human-game-craft, game-humanizer, and the three humanizer skills.",
+      "description": "Human + rigor layers only: game-router, human-game-craft, game-humanizer, zero-guesswork, and the three humanizer skills.",
       "strict": false,
       "skills": [
         "./skills/game-router",
         "./skills/human-game-craft",
         "./skills/game-humanizer",
+        "./skills/zero-guesswork",
         "./skills/humanizer",
         "./skills/humanizer-voices",
         "./skills/humanizer-score"

@@ -96,3 +96,6 @@ Report: the 10 scores, the two worst failures, the fixes made, and the final tot
 - This skill IS the human layer for everything the player sees, hears, or feels. `game-router` loads it on any player-visible create/change; it never replaces engine skills, it judges their output.
 - Its Human Review rubric (scored, ship threshold 40/50) is one of `game-router`'s four done-steps and must run before QA evidence is collected.
 - Player-readable strings it uncovers are routed to `game-humanizer`; general prose stays with the `humanizer` suite.
+
+### Rigor layer (v3)
+- `zero-guesswork` is mandatory on every task touching this skill: never guess (verify APIs against the installed version, read project facts, ask when the answer changes the outcome), never half-do a detail (walk its `references/easy-to-miss-details.md` for every surface touched), verify the REAL game with `zero-guesswork`'s Playwright screenshots during the build — not only at the end — and fix every console error and warning the moment it appears. Today's warning is tomorrow's bug.

@@ -1,152 +1,190 @@
 # 🎮 human-3d-web-game-skills
 
-**Bộ Agent Skills hoàn chỉnh giúp AI làm game 3D web edition siêu đẹp — và như NGƯỜI làm.**
-**v2.0.0** — cả 70 skills đạt chuẩn chất lượng chung (validate: 70/70 pass, 0 warnings).
+**71 Agent Skills for building 3D web games that are beautiful, human-crafted, and zero-defect.**
 
-> 70 skills cho Claude Code · Cursor · Codex · Gemini CLI · GitHub Copilot · Windsurf · Cline · Kiro…
-> Kết hợp tinh hoa của các repo skills game 3D web tốt nhất hiện nay với lớp **humanizer/human** để game tạo ra không chỉ chạy tốt mà còn có **gu, có hồn, không mang dấu vết AI**.
+[![Skills](https://img.shields.io/badge/skills-71%20%C2%B7%20v3.0.0-blue)](#-whats-inside)
+[![Validate](https://img.shields.io/badge/validate-71%2F71%20pass%200%20warn-brightgreen)](#-quality-gate)
+[![License](https://img.shields.io/badge/license-MIT%20%2B%20Apache--2.0-green)](LICENSE)
+[![Agents](https://img.shields.io/badge/works%20with-Claude%20Code%20%C2%B7%20Cursor%20%C2%B7%20Codex%20%C2%B7%20Gemini%20%C2%B7%20Copilot-lightgrey)](#-install)
 
-```bash
-npx skills add <owner>/human-3d-web-game-skills        # mọi agent (Node 22.20+)
-./install.sh --global --agent claude-code              # hoặc cài thủ công
+> The best game-dev skill packs get code running. This pack goes further: every game
+> it ships must **play well**, **look like a person with taste made it**, and **hold
+> up under real-browser verification with zero console errors or warnings**.
+
+```
+npx skills add tiendatmeow-source/human-3d-web-game-skills
 ```
 
 ---
 
-## Vì sao repo này khác biệt?
+## Why this pack is different
 
-Hầu hết skills AI làm game dừng ở "code chạy được". Repo này thêm **hai lớp bắt buộc** trước khi gọi là hoàn thành:
+Most skill packs stop at "the code runs". This pack enforces **three layers** before
+anything is called done — the router loads them automatically on every task:
 
-| Lớp | Skill | Làm gì |
+| Layer | Skills | Guarantee |
 | --- | --- | --- |
-| 🧠 **Router** | `game-router` | Tự nhận diện stack (Three.js / R3F / Phaser / PixiJS), nạp đúng 2–5 skill theo thứ tự, và **luôn** ghép lớp human vào mọi task |
-| 🎨 **Human craft** | `human-game-craft` | Xóa "dấu vết game AI": placement đều tăm tắp, material mặc định, ánh sáng phẳng, palette hỗn tạp, thiết kế theo checklist tính năng… Thay bằng art direction, bố cục có chủ đích, biến thể cố ý, 1 set-piece đáng nhớ, và **Human Review** 10 câu hỏi trước khi ship |
-| ✍️ **Humanizer** | `game-humanizer` + `humanizer` / `humanizer-voices` / `humanizer-score` | Mọi dòng chữ người chơi đọc (menu, HUD, tutorial, dialogue, quest, mô tả item, trang itch/store, patch notes) được viết lại như người thật: giữ nguyên sự kiện, thêm chi tiết cụ thể, đúng giọng từng bề mặt, quét 12+ dấu hiệu AI-writing, chấm điểm 0–100 |
+| 🧭 **Routing** | `game-router` | Detects your stack (Three.js / R3F / Phaser / PixiJS), sizes the task (T1 fix / T2 feature / T3 whole game), loads 2–5 skills in the right order |
+| 🎨 **Human layer** | `human-game-craft` + `game-humanizer` + humanizer suite | The game survives a scored **Human Review** (no AI-looking tells: uniform placement, default materials, flat lighting, generic naming); every string a player reads is rewritten to sound human and scored |
+| 🔬 **Rigor layer** | `zero-guesswork` | **No guessing** — APIs verified against the installed version, facts read from the code, ambiguity asked not assumed. **No half-done work** — an easy-to-miss-details checklist (empty states, focus rings, unmount cleanup, edge data…). **Real-game verification** — Playwright screenshots of the actual game *during* the build, read by the agent, fixed on sight. **Zero-error policy** — every console error/warning fixed the moment it appears; today's warning is tomorrow's bug |
 
-**Định nghĩa "hoàn thành" của pack này** (do `game-router` áp đặt):
-1. **Chơi được** — core loop chạy, input thật, console sạch
-2. **Đẹp & có gu** — qua Human Review trong `human-game-craft`
-3. **Chữ như người viết** — mọi string qua `game-humanizer`
-4. **Có bằng chứng QA** — screenshot + canvas check desktop/mobile (`playwright-game-testing` / `threejs-qa-release`)
+**Definition of done** (enforced by `game-router`, five steps):
+1. **Plays** — core loop works on real input, no regressions
+2. **Craft** — Human Review passed (`human-game-craft`, ship threshold 40/50)
+3. **Words** — every player-facing string passed `game-humanizer`
+4. **Rigor** — `verify_game.mjs` screenshots reviewed, 0 console errors / 0 warnings, detail checklist walked
+5. **Proof** — QA evidence archived (desktop + mobile screenshots, canvas non-blank check)
 
 ---
 
-## 🚀 Cài đặt
+## 🚀 Install
 
 ```bash
-# Cách 1 — skills CLI (khuyên dùng, hỗ trợ mọi agent)
-npx skills add <owner>/human-3d-web-game-skills
-npx skills add <owner>/human-3d-web-game-skills --only game-router,human-game-craft,game-humanizer   # chỉ lớp human + router
+# Option 1 — skills CLI (recommended; supports every agent, Node 22.20+)
+npx skills add tiendatmeow-source/human-3d-web-game-skills
 
-# Cách 2 — script có sẵn
-./install.sh                                    # .claude/skills trong project hiện tại
-./install.sh --global                           # ~/.claude/skills (mọi project)
-./install.sh --agent cursor --global            # agent khác
-./install.sh --only threejs-fundamentals,game-feel
+# layers + router only (if you already have engine skills)
+npx skills add tiendatmeow-source/human-3d-web-game-skills --only game-router,human-game-craft,game-humanizer,zero-guesswork
 
-# Cách 3 — Claude Code plugin
-claude plugin marketplace add <owner>/human-3d-web-game-skills
+# Option 2 — bundled installer
+./install.sh --global --agent claude-code      # or cursor, codex, gemini, copilot, cline, windsurf
+
+# Option 3 — Claude Code plugin
+claude plugin marketplace add tiendatmeow-source/human-3d-web-game-skills
 claude plugin install gamecraft@human-3d-web-game-skills
 ```
 
-Sau khi cài, chỉ cần nói: *"Build a 3D endless runner web game"* — `game-router` tự lo phần còn lại.
+Then just say: *"Build a 3D endless runner web game — beautiful, human-made, and verified."* `game-router` handles the rest.
+
+**Rigor tooling prerequisites** (for `zero-guesswork`'s verify loop):
+```bash
+npm i -D playwright && npx playwright install chromium
+```
 
 ---
 
-## 🆕 Nâng cấp v2.0.0 — "the human layer is not optional"
+## 📚 What's inside (71 skills)
 
-Toàn bộ 70 skills được nâng cấp theo một chuẩn chất lượng chung (xem [CHANGELOG.md](CHANGELOG.md)):
-
-- **Mọi skill** (70/70): metadata chuẩn hóa (license MIT/Apache-2.0 theo nguồn), section **Pack integration** riêng theo từng loại skill (engine giữ version discipline, creative giữ anti-tell rules, genre "template là mặc định không phải số phận", workflow giữ ship gate), trigger rõ ràng trong description.
-- **`game-router` v2**: phân tầng task (T1 fix nhanh / T2 feature / T3 whole game) với giới hạn skill nạp theo tầng; `references/routing-table.md` (ma trận route đầy đủ); `references/project-memory.md` (file `GAME-NOTE.md` mang trạng thái qua session — không bao giờ làm lại việc đã xong).
-- **`human-game-craft` v2**: catalog **40 tells / 5 họ** (visual · design · motion · audio · flow) kèm detect+fix; canvas art direction mẫu đã điền sẵn 3 phong cách; **rubric Human Review chấm điểm** 10×0–5, ngưỡng ship ≥40/50.
-- **`game-humanizer` v2**: 30 mẫu tell có rule detect + restraint; voice sheets cho 6 bề mặt; cookbook 12 cặp before/after; **script `tell_scan.py`** quét deterministic + chấm điểm 0–100 (CI-ready); bộ evals fixture.
-- **Repo tooling**: `scripts/validate.py` (quality gate toàn repo — chạy lúc này: **70 ok, 0 warnings, 0 failures**), CHANGELOG.
-
----
-
-## 📚 Danh mục 70 Skills
-
-### 🧭 Điều phối & lớp Human (original — "linh hồn" của pack)
-| Skill | Vai trò |
+### 🧭 Orchestration & layers (original — the soul of the pack)
+| Skill | Role |
 | --- | --- |
-| `game-router` | Router tổng: nhận diện stack → nạp skill đúng thứ tự → luôn ghép lớp human → định nghĩa hoàn thành |
-| `human-game-craft` | Craft "như người làm": art direction 1 đoạn, anti-AI-tells (visual/design/audio), bố cục, biến thể cố ý, set-piece, Human Review 10 câu |
-| `game-humanizer` | Humanizer chuyên game: 12+ tells máy + 8 tells riêng của game (tên generic, tutorial kiểu manual, store page liệt kê tính năng…) + voice per surface |
-| `humanizer` *(blader/humanizer)* | Humanizer văn bản tổng quát chuẩn Wikipedia's Signs of AI Writing |
-| `humanizer-voices` *(Aboudjem)* | 55 patterns + 5 giọng (casual/professional/technical/warm/blunt) + chấm điểm |
-| `humanizer-score` *(HarshithNayakaL)* | Script chấm điểm 0–100 + sửa deterministic, chạy CI được (`--check`, `--fix`, `--narrative`) |
+| `game-router` | Router + quality gate: stack detection, task tiers, ordered loading, 5-step done |
+| `human-game-craft` | Art-direction canvas, **40 AI-game tells** in 5 families (detect + fix), composition, variation, set-piece, scored Human Review rubric |
+| `game-humanizer` | Game text humanizer: 30 tell patterns, 6 voice sheets, 12-pair cookbook, `tell_scan.py` scorer, evals |
+| `zero-guesswork` | **Rigor layer**: never guess, finish every detail (incl. easy-to-miss ones), Playwright screenshots of the real game (`verify_game.mjs`), zero-error policy |
+| `humanizer` *(blader)* | General-purpose prose humanizer (Wikipedia's Signs of AI Writing) |
+| `humanizer-voices` *(Aboudjem)* | 55 patterns + 5 named voices + 0–100 score |
+| `humanizer-score` *(HarshithNayakaL)* | Deterministic scoring/fixing CLI (`--check`, `--fix`, `--narrative`), CI-ready |
 
-### 🌐 Engine web (nền tảng kỹ thuật)
-`threejs-fundamentals` · `threejs-geometry` · `threejs-materials` · `threejs-lighting` · `threejs-textures` · `threejs-animation` · `threejs-loaders` · `threejs-shaders` *(kèm TSL/WebGPU)* · `threejs-postprocessing` · `threejs-interaction` · `threejs-performance` · `threejs-react-three-fiber` · `threejs-asset-pipeline` *(Draco/meshopt/KTX2)* — *CloudAI-X, verify trên three.js r186–r187*
+### 🌐 Engine foundations (verified on three.js r186–r187)
+`threejs-fundamentals` · `threejs-geometry` · `threejs-materials` · `threejs-lighting` · `threejs-textures` · `threejs-animation` · `threejs-loaders` · `threejs-shaders` *(incl. TSL/WebGPU)* · `threejs-postprocessing` · `threejs-interaction` · `threejs-performance` · `threejs-react-three-fiber` · `threejs-asset-pipeline` *(Draco/meshopt/KTX2)* — *CloudAI-X*
 
 `threejs-scene-setup` · `threejs-materials-lighting` · `threejs-gltf-loading` · `phaser-core` · `phaser-arcade-physics` · `pixijs-rendering` — *awesome-gamedev-agent-skills*
 
-### 🕹️ Làm game Three.js "AAA" (gameplay → ship)
-`threejs-game-director` *(entrypoint tự route 9 skill em)* · `threejs-gameplay-systems` · `threejs-aaa-graphics-builder` · `threejs-aaa-vfx-builder` · `threejs-game-ui-designer` · `threejs-3d-generator` *(Tripo API)* · `threejs-image-generator` · `threejs-audio-generator` · `threejs-debug-profiler` · `threejs-qa-release` *(Playwright + visual regression)* — *majidmanzarpour/threejs-game-skills*
+### 🕹️ AAA Three.js game pipeline (gameplay → ship)
+`threejs-game-director` *(routes its 9 siblings)* · `threejs-gameplay-systems` · `threejs-aaa-graphics-builder` · `threejs-aaa-vfx-builder` · `threejs-game-ui-designer` · `threejs-3d-generator` *(Tripo API)* · `threejs-image-generator` · `threejs-audio-generator` · `threejs-debug-profiler` · `threejs-qa-release` *(Playwright + visual regression)* — *majidmanzarpour/threejs-game-skills*
 
-### 🎓 Chuyên ngành (engine-neutral)
-`game-feel` ⭐ *(juice: hit-stop, screen shake, squash & stretch — 25k lượt cài)* · `game-ui-ux` · `level-design` · `camera-systems` · `input-systems` · `audio-design` · `game-ai` · `ai-behavior-trees-utility-ai` · `shader-programming` · `performance-optimization` · `physics-tuning` · `procedural-gen` · `dialogue-systems` · `save-systems` · `create-game-assets`
+### 🎓 Disciplines (engine-neutral)
+`game-feel` ⭐ *(juice: hit-stop, screen shake, squash & stretch — 25k installs)* · `game-ui-ux` · `level-design` · `camera-systems` · `input-systems` · `audio-design` · `game-ai` · `ai-behavior-trees-utility-ai` · `shader-programming` · `performance-optimization` · `physics-tuning` · `procedural-gen` · `dialogue-systems` · `save-systems` · `create-game-assets`
 
-### 🗺️ Thể loại
+### 🗺️ Genres
 `fps-shooter` · `fps-arena` · `platformer` · `roguelike` · `tower-defense` · `tower-defense-3d` · `isometric-3d` · `puzzle` · `rpg` · `survival-crafting` · `visual-novel` · `card-game`
 
-### 🔧 Workflow & QA
-`vibe-game-workflow` *(idea → TinyPRD → build từng feature → test → ship)* · `game-asset-pipeline` *(assets.json manifest)* · `playwright-game-testing` · `partykit-multiplayer` *(multiplayer realtime)* · `prototype-fast` · `game-jam` · `itch-publish` · `game-docs`
+### 🔧 Workflows & QA
+`vibe-game-workflow` *(idea → TinyPRD → feature-by-feature → test → ship)* · `game-asset-pipeline` *(assets.json manifest)* · `playwright-game-testing` · `partykit-multiplayer` · `prototype-fast` · `game-jam` · `itch-publish` · `game-docs`
 
 ---
 
-## 🧪 Ví dụ sử dụng
+## 🔬 The rigor layer in practice
+
+Every task runs this loop ([full guide](skills/zero-guesswork/references/verify-loop.md)):
+
+```bash
+# dev server running → drive the REAL game
+node skills/zero-guesswork/scripts/verify_game.mjs http://localhost:5173 --out qa
+# → qa/desktop.png, qa/mobile.png, qa/report.json
+# → exits non-zero on console errors (use --fail-on-warn before release)
+```
+
+The agent then **reads the screenshots**, fixes what it sees (overlap, clipping,
+wrong colors, blank canvas), fixes **every** console error/warning immediately —
+never silenced, never deferred — and re-runs until clean. Claims without evidence
+("looks good", "tests pass") are forbidden; evidence or it did not happen.
+
+---
+
+## 🧪 Example sessions
 
 ```
-Build a 3D tower defense game on the web, beautiful, and the text should feel
-like a person wrote it.
+Build a 3D tower defense web game, beautiful, text like a human wrote it.
 ```
-→ `game-router` nạp: `tower-defense-3d` + `threejs-gameplay-systems` + `level-design` → `human-game-craft` (art direction + anti-tells) → `game-humanizer` (tên tháp, tutorial, trang itch) → `threejs-qa-release`.
+→ `game-router`: `vibe-game-workflow` + `tower-defense-3d` + `threejs-gameplay-systems` →
+`human-game-craft` (art direction first) + `game-humanizer` (names, tutorial, store page) +
+`zero-guesswork` (verify loop each step) → `playwright-game-testing` evidence.
 
 ```
-The game runs but it looks like an AI made it. Fix that.
+Don't guess anything. Check every detail and screenshot the game before you say it's done.
 ```
-→ `human-game-craft` Part 1 (săn tells) → Part 2 (craft moves) → `game-feel` → Human Review.
+→ `zero-guesswork` leads: facts verified against installed versions, easy-to-miss
+checklist walked, `verify_game.mjs` screenshots reviewed, console at 0/0.
 
 ```
 /humanizer-score fix all UI strings and the store page, then score them.
 ```
-→ `game-humanizer` viết lại → `humanizer-score --check` báo điểm.
+→ `game-humanizer` rewrite → `humanizer-score --check` report.
 
 ---
 
-## 📁 Cấu trúc repo
+## 🏗️ Repository layout
 
 ```
 human-3d-web-game-skills/
-├── README.md  CHANGELOG.md  LICENSE  THIRD_PARTY_NOTICES.md
-├── install.sh                 ← cài vào mọi agent
-├── scripts/validate.py        ← quality gate: 70 skills phải pass 100%
-├── .claude-plugin/            ← Claude Code plugin marketplace
-└── skills/                    ← 70 thư mục skill chuẩn Agent Skills
-    ├── game-router/           (v2: routing-table.md + project-memory.md)
-    ├── human-game-craft/      (v2: 40 tells · art-direction canvas · review rubric)
-    ├── game-humanizer/        (v2: 30 tell patterns · voice sheets · tell_scan.py · evals)
-    ├── humanizer/  humanizer-voices/  humanizer-score/     (humanizer suite)
-    ├── threejs-*/ phaser-*/ pixijs-*/                      (engine + game AAA)
-    ├── game-feel/ game-ui-ux/ level-design/ …              (disciplines)
-    ├── fps-shooter/ roguelike/ tower-defense-3d/ …         (genres)
-    └── vibe-game-workflow/ playwright-game-testing/ …      (workflows)
+├── README.md · CHANGELOG.md · CONTRIBUTING.md · LICENSE · THIRD_PARTY_NOTICES.md
+├── install.sh                    # install into any agent (project or global)
+├── scripts/validate.py           # quality gate: all 71 skills must pass
+├── .claude-plugin/               # Claude Code plugin marketplace
+└── skills/                       # 71 skill folders, Agent Skills standard
+    ├── game-router/              # v3 tiers · routing-table.md · project-memory.md
+    ├── human-game-craft/         # 40 tells · art-direction canvas · review rubric
+    ├── game-humanizer/           # 30 patterns · voice sheets · tell_scan.py · evals
+    ├── zero-guesswork/           # no-guessing · verify-loop · easy-to-miss-details · verify_game.mjs
+    ├── humanizer/ humanizer-voices/ humanizer-score/
+    ├── threejs-*/ phaser-*/ pixijs-*/        # engine + AAA pipeline
+    ├── game-feel/ level-design/ …            # disciplines
+    ├── fps-shooter/ roguelike/ …             # genres
+    └── vibe-game-workflow/ …                 # workflows
 ```
 
-Mỗi skill là thư mục chuẩn **Agent Skills** (`SKILL.md` + `references/` + `scripts/` tùy skill) — chạy nguyên bản trên mọi agent hỗ trợ chuẩn này.
+Every skill folder follows the [Agent Skills](https://github.com/agentskills/agentskills)
+standard (`SKILL.md` + `references/` + `scripts/`), so the same files load natively
+across the ecosystem.
 
 ---
 
-## 🙏 Credits & giấy phép
+## ✅ Quality gate
 
-Nội dung original (router + lớp human): **MIT**. Các skill đóng gói giữ giấy phép gốc — xem [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md):
+```bash
+python3 scripts/validate.py
+# validate: 71 skills passed all checks
+# summary: 71 ok, 0 warnings, 0 failures
+```
 
-- [cloudai-x/threejs-skills](https://github.com/cloudai-x/threejs-skills) (MIT)
-- [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) (MIT)
+The gate enforces: valid frontmatter, folder/`name` match, description ≤ 1024 chars
+with explicit activation triggers, license field, Pack-integration section, rigor-layer
+reference, and a minimum substance floor.
+
+---
+
+## 🙏 Credits & license
+
+Original content (router, human layer, rigor layer, tooling): **MIT** — see [LICENSE](LICENSE).
+Bundled skills keep their upstream licenses (MIT / Apache-2.0) — see
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md):
+
+- [cloudai-x/threejs-skills](https://github.com/cloudai-x/threejs-skills) · [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) · [shipshitgames/skills](https://github.com/shipshitgames/skills) (MIT)
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) (Apache-2.0)
-- [shipshitgames/skills](https://github.com/shipshitgames/skills) (MIT)
 - [blader/humanizer](https://github.com/blader/humanizer) · [Aboudjem/humanizer-skill](https://github.com/Aboudjem/humanizer-skill) · [HarshithNayakaL/humanizer-claude-skill](https://github.com/HarshithNayakaL/humanizer-claude-skill) (MIT)
 
-Cảm ơn các tác giả upstream. Star/fork các repo gốc nếu bạn thấy hữu ích!
+Star the upstream repos if you find them useful. Built with obsession by
+[@tiendatmeow-source](https://github.com/tiendatmeow-source) — contributions welcome
+(see [CONTRIBUTING.md](CONTRIBUTING.md)).

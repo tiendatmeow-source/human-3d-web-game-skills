@@ -1,5 +1,47 @@
 # Changelog — human-3d-web-game-skills
 
+## 3.0.0 — 2026-12-06 ("Global Edition — verify, don't guess")
+
+Fully English, global-ready release. Adds the rigor layer and upgrades everything.
+
+### NEW — `zero-guesswork` (the rigor layer, 71st skill)
+- **Pillar 1 — Never guess:** verify APIs against the *installed* version (grep/
+  typecheck the package), read project facts from code, read full error text, ask
+  when the answer changes the outcome, never fabricate results ("evidence or it did
+  not happen"), cite external facts. `references/no-guessing.md` with habits + the
+  30-second rule.
+- **Pillar 2 — Meticulous to the last detail:** `references/easy-to-miss-details.md`
+  — 8-section checklist (UI states, responsive, a11y, lifecycle/resource cleanup,
+  edge data, gameplay edges, audio, perf, copy) for details players feel but never
+  name. A noticed-and-skipped detail counts as half-done work.
+- **Pillar 3 — Playwright shots of the REAL game:** `scripts/verify_game.mjs` — a
+  real Playwright driver (desktop 1280×800 + mobile 390×844, console error/warning
+  capture, page errors, failed requests, canvas non-blank heuristic, `report.json`,
+  `--fail-on-warn`, `--json`). `references/verify-loop.md` defines the loop: run it
+  *during* the build, READ the screenshots, fix on sight, re-run until clean.
+- **Pillar 4 — Zero-error policy:** every console error/warning fixed the moment it
+  appears — never silenced, never deferred, never stacked under new features;
+  deprecation warnings count; a red build stops the line.
+
+### All 71 skills
+- **Rigor layer section** appended to every skill (v3 blanket note), referencing
+  `zero-guesswork` as mandatory on every task.
+- Quality gate extended: every skill must reference the rigor layer.
+
+### game-router v3
+- Three laws (human layer, rigor layer, few-skills-in-order); **five-step**
+  definition of done (Plays → Craft → Words → **Rigor** → Proof) with the
+  zero-guesswork report requirements; T2/T3 verification now requires
+  `verify_game.mjs` screenshots reviewed.
+
+### Repo
+- **Full English** README (global release) with badges, layer architecture, rigor
+  showcase, and quality-gate section.
+- `CONTRIBUTING.md` (skill standards, the content bar: no guessing, no
+  half-measures, evidence over claims).
+- `marketplace.json` regenerated for 71 skills with a layers-only plugin
+  (`gamecraft-human`).
+
 ## 2.0.0 — 2026-12-06 ("the human layer is not optional")
 
 Comprehensive upgrade of **all 70 skills** to a common v2 quality standard.

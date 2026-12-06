@@ -231,3 +231,6 @@ Last verified: 2026-11-30.
 - Entry point is `game-router`. Keep simulation and feedback separate (shake moves the camera, hit-stop scales time) so polish never corrupts the gameplay state.
 - Tunable values live in one config block; never bury magic numbers in systems code.
 - Player-facing strings from this skill (settings names, save-slot labels, status messages) must pass `game-humanizer`; config vocabulary must not leak to players.
+
+### Rigor layer (v3)
+- `zero-guesswork` is mandatory on every task touching this skill: never guess (verify APIs against the installed version, read project facts, ask when the answer changes the outcome), never half-do a detail (walk its `references/easy-to-miss-details.md` for every surface touched), verify the REAL game with `zero-guesswork`'s Playwright screenshots during the build — not only at the end — and fix every console error and warning the moment it appears. Today's warning is tomorrow's bug.

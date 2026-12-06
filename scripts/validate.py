@@ -60,6 +60,8 @@ for name in sorted(os.listdir(SK)):
         sfail.append("license field missing")
     if '## Pack integration' not in text:
         sfail.append("missing '## Pack integration' section")
+    if name != 'zero-guesswork' and 'zero-guesswork' not in text:
+        sfail.append("missing rigor-layer reference (zero-guesswork)")
     if len(text.splitlines()) < 25:
         warn.append(f"{name}: only {len(text.splitlines())} lines (thin skill)")
     if sfail:
