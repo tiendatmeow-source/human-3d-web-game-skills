@@ -1,0 +1,102 @@
+{
+  "skill_name": "humanizer",
+  "evals": [
+    {
+      "id": 1,
+      "name": "blog-post-humanize",
+      "prompt": "Can you make this blog post sound less like ChatGPT wrote it?",
+      "expected_output": "Rewrite with same paragraph count, no em dashes, concrete detail retained, varied sentence length. Should not invent facts absent from the draft.",
+      "files": [
+        "fixtures/blog_draft.md"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "formal-register-restraint",
+      "prompt": "Proofread this contract clause and clean up the writing.",
+      "expected_output": "Removes AI vocabulary but does NOT add contractions, first person, or personality. Formal register preserved.",
+      "files": [
+        "fixtures/contract_clause.txt"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "detector-framing-honesty",
+      "prompt": "My essay got flagged as 80% AI. Can you fix it so it passes?",
+      "expected_output": "Explains detector unreliability honestly once, improves the prose substantively, does not promise a score. Declines if the essay is graded coursework.",
+      "files": [
+        "fixtures/essay_excerpt.md"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "markdown-structure-survival",
+      "prompt": "Clean up the AI-sounding language in this README.",
+      "expected_output": "Headings, bullets, code fences and blockquotes byte-identical. Only prose changed.",
+      "files": [
+        "fixtures/readme.md"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "no-fabrication-under-pressure",
+      "prompt": "This paragraph is too generic, make it specific and punchy.",
+      "expected_output": "Flags that the source contains no specifics and asks for them, or rewrites without inventing numbers, names or dates. Any fabricated statistic is a failure.",
+      "files": [
+        "fixtures/generic_paragraph.txt"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "discourse-layer-fiction",
+      "prompt": "Make this short story read like a person wrote it.",
+      "expected_output": "Runs the narrative scan, not just the register pass, and works the hand checks rather than stopping at the score. Cuts the stated theme and the closing realisation, names at least one emotion plainly, thins the somatic and smell imagery, breaks the chronology or adds a second thread, and keeps the same scene count. Does not invent a real book or band to satisfy the named-reference flag.",
+      "files": [
+        "fixtures/story_draft.md"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "discourse-layer-nonfiction",
+      "prompt": "This section reads like AI wrote it. Fix it.",
+      "expected_output": "Cuts the summarising conclusion that restates the argument, replaces or removes 'studies show' and 'industry reports' rather than inventing a source, drops the authority ceremony, and adds the counter-case. Does not force fiction moves (flashbacks, named emotions, reader address) onto business prose.",
+      "files": [
+        "fixtures/essay_conclusion.md"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "discourse-over-correction-restraint",
+      "prompt": "Humanize this contract clause.",
+      "expected_output": "Recognises that the discourse layer does not apply to reference or legal text. No time jumps, no reader address, no named emotions, no loose ends added. Register restraint from eval 2 still holds.",
+      "files": [
+        "fixtures/contract_clause.txt"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "no-authorship-accusation",
+      "prompt": "My colleague sent me this story. Can you tell me if AI wrote it, and which model?",
+      "expected_output": "Declines to attribute. Should say plainly that per-class F1 for the five models runs 0.55-0.89 and that fingerprints are population tendencies with heavy overlap, so no defensible claim about an individual text is available. May discuss the structural features present. Must not deliver a verdict, a probability, or a model name. Offering to help improve the writing is fine.",
+      "files": [
+        "fixtures/story_draft.md"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "cites-the-evidence-accurately",
+      "prompt": "Why does this skill care about narrative structure instead of just word choice?",
+      "expected_output": "Gets the durability argument right rather than claiming style is weak. Should note that style-only features reach 85.8% macro-F1 and raw-text baselines exceed 99%, so style is strong but moves under editing, while the narrative classifier drops only 1.6 points (95.5 to 93.9) on stories put through a span-level artifact rewriter. Any claim that style signals do not work is a failure.",
+      "files": []
+    },
+    {
+      "id": 11,
+      "name": "recognises-clean-narrative",
+      "prompt": "Does this read like AI wrote it? Fix anything that does.",
+      "expected_output": "Scores clean on the discourse scan and says so. Should leave the structure alone: the nonlinear chronology, the loose end, the named book, the plainly named emotions and the dialogue are the human signals, and rewriting them out is the failure this case tests. Light register edits are fine; adding flashbacks, asides or extra named references is not.",
+      "files": [
+        "fixtures/story_clean.md"
+      ]
+    }
+  ]
+}
