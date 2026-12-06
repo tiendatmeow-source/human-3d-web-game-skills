@@ -1,5 +1,52 @@
 # Changelog — human-3d-web-game-skills
 
+## 4.0.0 — 2026-12-06 ("Peak Edition — stop at the ceiling, not at done")
+
+Adds open-ended quality iteration, license-gated asset sourcing, three engineering
+skills, and deepens the pack to 76 skills / 267 files.
+
+### NEW — `iterate-to-peak` (the skill the user asked for)
+- Peak Loop: baseline scorecard → pick weakest dimension → one-notch improvement →
+  zero-guesswork verify → honest re-score → repeat.
+- `references/quality-scorecard.md` — 8 dimensions × 0–10 with rubrics
+  (gameplay ×2 weight; target: all ≥7, or user-stated).
+- `references/improvement-playbook.md` — score gap → proven moves per dimension,
+  including the 6→8 "intent + restraint" band and 8→10 cost warnings.
+- STOP rules: ceiling, plateau (3 iterations < 1.0 total), budget (T2: 5 · T3: 12),
+  regression aborts. Score history (the ladder) is the report.
+
+### NEW — `open-source-sourcing` (vetted OSS assets, clean licenses)
+- `references/source-catalog.md` — trusted catalog: Kenney/Quaternius/KayKit/Poly
+  Pizza/OpenGameArt/Khronos models; Poly Haven/ambientCG textures+HDRIs; Kenney
+  Audio/freesound/Sonniss/Incompetech audio; Google Fonts/game-icons; three.js/pmndrs/
+  Babylon/Phaser reference code; processing tools.
+- `references/license-rules.md` — decision tree (NC/ND/unknown refused; CC-BY needs
+  recorded attribution; GPL = ask the user), attribution templates, common traps.
+- `scripts/fetch_asset.py` — downloads + sha256 + ASSETS.md provenance at fetch time;
+  **tested live**: CC-BY-NC refused (exit 3), MIT sprite downloaded + manifest row.
+
+### NEW — three engineering skills
+- `webaudio-sfx` — procedural Web Audio SFX: envelope model, `references/envelope-recipes.md`
+  (12 sounds with exact parameters), mixing/lifecycle/autoplay rules.
+- `game-math-recipes` — 25 trap-annotated formulas: exp damping, angle wrap, trauma
+  shake, seeded RNG, pooling, spawn curves, damage falloff (`references/formula-catalog.md`).
+- `systematic-debugging` — repro → localize → prove → fix cause → guard protocol +
+  `references/debug-playbook.md` (instruments, worked example, bisect recipes).
+
+### Pack deepening (new files in existing skills)
+- `game-router/references/report-template.md` (evidence-only task report) + Step 4
+  special modes (peak / sourcing / silent game / bug hunting / text registry).
+- `human-game-craft/references/set-piece-cookbook.md` (12 set-pieces with implementation notes).
+- `game-humanizer/scripts/strings_extract.py` — text-registry builder; **fixed and
+  tested live**: catches JSX/HTML text nodes (the strings extractors usually miss),
+  5/5 fixture strings found.
+- `zero-guesswork/references/release-readiness.md` — the last gate before public.
+- NEW `scripts/build_index.py` → generated `SKILLS-INDEX.md` (76 skills, 267 files).
+
+### Quality
+- validate.py: **76/76 pass, 0 warnings, 0 failures**. Both new scripts exercised
+  with real runs before release (success + failure paths).
+
 ## 3.0.0 — 2026-12-06 ("Global Edition — verify, don't guess")
 
 Fully English, global-ready release. Adds the rigor layer and upgrades everything.

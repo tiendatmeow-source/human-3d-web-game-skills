@@ -4,13 +4,13 @@
     "name": "human-3d-web-game-skills"
   },
   "metadata": {
-    "description": "71 Agent Skills to build beautiful, human-crafted, zero-defect 3D web games: Three.js/React Three Fiber/Phaser/PixiJS engine skills, AAA game skills, genres, QA — always paired with the human layer (human-game-craft + game-humanizer) and the rigor layer (zero-guesswork: verify, don't guess; finish every detail; Playwright screenshots of the real game; fix every error and warning immediately)."
+    "description": "76 Agent Skills to build beautiful, human-crafted, zero-defect 3D web games: engine/AAA/genre/QA skills with the human layer (human-game-craft + game-humanizer), the rigor layer (zero-guesswork), peak iteration (iterate-to-peak), and license-gated open-source sourcing."
   },
   "plugins": [
     {
       "name": "gamecraft",
       "source": "./",
-      "description": "Everything: game-router orchestrator, human layer (human-game-craft, game-humanizer, humanizer suite), rigor layer (zero-guesswork), engine/AAA/discipline/genre/workflow skills.",
+      "description": "Everything: game-router orchestrator, human layer, rigor layer, peak/sourcing/math/debug/webaudio skills (v4), engine/discipline/genre/workflow skills.",
       "strict": false,
       "skills": [
         "./skills/ai-behavior-trees-utility-ai",
@@ -27,6 +27,7 @@
         "./skills/game-feel",
         "./skills/game-humanizer",
         "./skills/game-jam",
+        "./skills/game-math-recipes",
         "./skills/game-router",
         "./skills/game-ui-ux",
         "./skills/human-game-craft",
@@ -36,7 +37,9 @@
         "./skills/input-systems",
         "./skills/isometric-3d",
         "./skills/itch-publish",
+        "./skills/iterate-to-peak",
         "./skills/level-design",
+        "./skills/open-source-sourcing",
         "./skills/partykit-multiplayer",
         "./skills/performance-optimization",
         "./skills/phaser-arcade-physics",
@@ -53,6 +56,7 @@
         "./skills/save-systems",
         "./skills/shader-programming",
         "./skills/survival-crafting",
+        "./skills/systematic-debugging",
         "./skills/threejs-3d-generator",
         "./skills/threejs-aaa-graphics-builder",
         "./skills/threejs-aaa-vfx-builder",
@@ -83,6 +87,7 @@
         "./skills/tower-defense-3d",
         "./skills/vibe-game-workflow",
         "./skills/visual-novel",
+        "./skills/webaudio-sfx",
         "./skills/zero-guesswork"
       ]
     },

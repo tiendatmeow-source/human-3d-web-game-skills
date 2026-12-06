@@ -2,13 +2,13 @@
 license: MIT
 name: game-router
 description: >
-  Master router and quality gate for the human-3d-web-game-skills pack (71 skills).
+  Master router and quality gate for the human-3d-web-game-skills pack (76 skills).
   Detects the web game stack (Three.js, React Three Fiber, Phaser, PixiJS), sizes the
   task (quick fix, feature, or whole game), loads the right engine, gameplay, genre,
-  and QA skills in order — always paired with the human layer (human-game-craft for
-  the game, game-humanizer for every player-readable string) and the rigor layer
-  (zero-guesswork: no guessing, full details, Playwright screenshots of the real
-  game, zero error/warning tolerance). Use for ANY request to build, polish, ship,
+  and QA skills in order — always paired with the human layer (human-game-craft,
+  game-humanizer) and the rigor layer (zero-guesswork). Handles open-ended requests
+  via iterate-to-peak (improve until ceiling/plateau) and asset sourcing via
+  open-source-sourcing (license-gated). Use for ANY request to build, polish, ship,
   or review a browser game, or when unsure which pack skill applies. Enforces the
   five-step definition of done before work is called complete.
 ---
@@ -81,6 +81,20 @@ Examples:
 - General prose outside the game → `humanizer` (or `humanizer-voices`). Never stack
   all three humanizers on one text.
 
+## Step 4 — Special modes (v4)
+
+- **Open-ended quality** — "until it's the best", "keep improving", "max quality":
+  load `iterate-to-peak` and run its loop until ceiling, plateau, or budget. The
+  five done-steps still gate every iteration; the peak ladder goes in the report.
+- **Asset sourcing** — "find free/open-source models, audio, fonts, code":
+  load `open-source-sourcing`; license gate BEFORE download; provenance recorded
+  with `fetch_asset.py`; style gate = the art-direction canvas.
+- **Silent game** — load `webaudio-sfx` for procedural SFX (zero assets/zero license).
+- **Bug hunting** — load `systematic-debugging` (repro → localize → prove → fix →
+  guard) and `game-math-recipes` when symptoms smell like timing/randomness.
+- **Text registry** — before any full text sweep, run `game-humanizer`'s
+  `scripts/strings_extract.py` over the source so no string is missed.
+
 ## Working rules (non-negotiable)
 
 - **One playable loop first.** Grey boxes are fine for the first playable. Beauty is
@@ -108,9 +122,10 @@ Examples:
 5. **Proof** — QA evidence archived (`playwright-game-testing` / `threejs-qa-release`):
    screenshots, canvas non-blank check, desktop + mobile viewport.
 
-Report at the end: tier, skills loaded and why, the five done-steps with evidence,
-and anything intentionally deferred. Save state to the project note (T3) so the next
-session never restarts finished work.
+Report at the end (template: `references/report-template.md`): tier, skills loaded
+and why, the five done-steps with evidence, peak ladder if run, and anything
+intentionally deferred. Save state to the project note (T3) so the next session
+never restarts finished work.
 
 ## Pack integration (human-3d-web-game-skills v3)
 - This skill IS the entry point: it loads the other 70 skills, enforces both layers (human + rigor), and gates the five-step definition of done.

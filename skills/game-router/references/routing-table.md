@@ -46,6 +46,17 @@ player-visible or player-readable output. Tier limits still apply (2–5 skills)
 | Visual novel | `visual-novel` | character voice sheets |
 | Card game | `card-game` | card text = item-descriptor rules |
 
+## Open-ended quality & sourcing (v4)
+
+| Request | Load | Notes |
+| --- | --- | --- |
+| "until it's the best" / "keep improving" / "max quality" | `iterate-to-peak` | peak loop until ceiling/plateau/budget; report the ladder |
+| "find free assets" / "source models/audio/fonts" / "open source" | `open-source-sourcing` | license gate first; fetch_asset.py records provenance |
+| "add sound effects" / game is silent | `webaudio-sfx` (or `open-source-sourcing` for music) | procedural SFX, zero assets |
+| Motion/timing/random "feels off" | `game-math-recipes` (+ `game-feel`) | frame-rate independent math |
+| Bug / crash / "it doesn't work" | `systematic-debugging` | repro → localize → prove → fix → guard |
+| Set-piece / memorable moment missing | `human-game-craft` + `references/set-piece-cookbook.md` | one hero set-piece per game |
+
 ## Cross-cutting skill clusters
 
 - **Graphics depth**: `threejs-geometry` → `threejs-materials` → `threejs-textures` → `threejs-lighting` → `threejs-postprocessing` (load only what the task touches).
