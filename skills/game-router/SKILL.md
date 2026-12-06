@@ -131,3 +131,21 @@ never restarts finished work.
 - This skill IS the entry point: it loads the other 70 skills, enforces both layers (human + rigor), and gates the five-step definition of done.
 - Its routing (`references/routing-table.md`) and project note (`references/project-memory.md`) override ad-hoc skill selection whenever it is active.
 - Every routed task ends with a report containing verified evidence only — claims without evidence are rewritten or cut.
+
+### Apex tier (v5) — new routes, sixth done-step
+- **Doctrine route:** `quality-first` loads on ANY task implying quality over
+  speed ("no time limit", "best result", "100% power", "premium") — it may
+  expand iteration budgets and forbids silent scope cuts.
+- **Research route:** `build-research` loads when the task touches unknown
+  APIs, current-world facts, or domain numbers (economy, pacing) — cited
+  sources, then verification.
+- **Detail route:** `game-detail-density` + `world-building-craft` load when
+  the request says "more detail / premium / AAA / world feels empty".
+- **Design route:** `progression-systems` (leveling, loot, economy) and
+  `boss-encounter-design` (bosses, finales, elite fights) load on RPG/encounter
+  work.
+- **Ship route:** `single-file-html-build` for packaging/deploying web games;
+  `mobile-web-controls` for any mobile/touch/fullscreen requirement.
+- **Sixth done-step — Ship gate:** `adversarial-review` verdict must read
+  SHIP (zero open P0/P1) before any deliverable is called done. Its report
+  lines join the five done-steps in the task report.

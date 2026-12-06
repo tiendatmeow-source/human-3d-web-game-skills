@@ -99,3 +99,14 @@ Report: the 10 scores, the two worst failures, the fixes made, and the final tot
 
 ### Rigor layer (v3)
 - `zero-guesswork` is mandatory on every task touching this skill: never guess (verify APIs against the installed version, read project facts, ask when the answer changes the outcome), never half-do a detail (walk its `references/easy-to-miss-details.md` for every surface touched), verify the REAL game with `zero-guesswork`'s Playwright screenshots during the build — not only at the end — and fix every console error and warning the moment it appears. Today's warning is tomorrow's bug.
+
+### Apex tier (v5) — detail and place
+- Review now includes **zoom crops** (2× on one interesting corner per hero
+  area): a frame that scores well but crops flat is capped at 6/10 visuals
+  until `game-detail-density` layers land.
+- Scenes are judged with `world-building-craft`'s three questions (who was
+  here, what happened, where next) — a pretty room that answers none of them
+  is decoration, not a world.
+- "Premium" means the diminishing-returns ladder is climbed in order:
+  silhouette → surface → micro → motion → audio. Skipping to particles is
+  the classic tell.

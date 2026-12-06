@@ -75,3 +75,16 @@ Peak: remaining gaps (honest): audio 6 (needs real music), code health 7
 - `game-router` loads this skill when the request implies an open-ended ceiling ("until it's the best", "keep improving", "max quality"). It runs ON TOP of the human and rigor layers — it never replaces their gates.
 - Every iteration is a full zero-guesswork cycle (verify_game screenshots, 0 console errors/warnings) and respects the human layer (Human Review, text score) as dimensions of the scorecard.
 - Its score history and stop reason land in the task report via game-router's `references/report-template.md`.
+
+### Apex tier (v5) — no time ceiling on quality
+- When the user grants unlimited time ("take as long as you need", "best
+  possible", "100% power"), the iteration budget EXPANDS: the default cap is
+  removed and only the ceiling/plateau rules stop the loop. `quality-first`
+  governs every trade-off.
+- If scope outruns the real budget, cut SCOPE with the user's consent —
+  never cut verification, detail, or polish silently.
+- Detail density is a first-class scorecard dimension now: a scene that is
+  correct but flat cannot score past 6/10 on visuals (see
+  `game-detail-density` for the investment ladder).
+- No scorecard is final until `adversarial-review` returns SHIP — a "peak"
+  that a griefer can break in ten minutes is not a peak.

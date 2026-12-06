@@ -201,3 +201,31 @@ Last verified: 2026-11-30.
 
 ### Rigor layer (v3)
 - `zero-guesswork` is mandatory on every task touching this skill: never guess (verify APIs against the installed version, read project facts, ask when the answer changes the outcome), never half-do a detail (walk its `references/easy-to-miss-details.md` for every surface touched), verify the REAL game with `zero-guesswork`'s Playwright screenshots during the build — not only at the end — and fix every console error and warning the moment it appears. Today's warning is tomorrow's bug.
+
+### Apex tier (v5) — the measured juice ladder
+Numbers distilled from game-feel research (juice-tier studies, GDC camera
+math, action-game feedback practice) — tune inside these bands:
+
+| Event tier | Trauma | Hit-stop | Particles | Extras | Examples |
+| --- | --- | --- | --- | --- | --- |
+| trivial | none–0.10 | none | 0–4 | tick SFX | footstep, UI hover, coin |
+| small | 0.10–0.20 | none | 0–4 | — | land dust, minor pickup |
+| medium | 0.30–0.50 | 0.04–0.06 s | 6–12 | hit flash | normal hit, jump-land |
+| large | 0.70–1.00 | 0.10–0.15 s | 20–40 | flash + number pop | crit, explosion, boss hit |
+| critical | full (decaying) | 0.2–0.3 s | 50+ | slow-mo + zoom | boss death, game win |
+
+- **One-button test:** polish a single action (jump OR shoot) in isolation
+  until it feels perfect before layering anything else.
+- **Medium juice beats extreme juice** (controlled studies: extreme juiciness
+  underperforms medium on motivation and play time). When unsure, dial down.
+- **Directional + decaying shake:** push along the impact vector with
+  exponential decay; never per-frame white noise; shake the CAMERA, never the
+  simulated body.
+- **Hit-stop timers must be real-time** (scaled timers stall at timeScale 0 —
+  the classic "game frozen forever" bug); one trigger per impact, not per
+  held frame.
+- **5–8 tiny responses within ~100 ms** make one satisfying hit (sound +
+  particles + hit-stop + flash + knockback + shake + number). Stack, then
+  return to rest — juice is transient by definition.
+- Accessibility gates: "reduce shake", "reduce flashing", "reduce camera
+  motion" options; never exceed the WCAG flash threshold.

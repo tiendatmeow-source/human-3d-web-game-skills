@@ -120,3 +120,18 @@ Rigor: deferred details: <none | list with reasons>
 - This skill IS the rigor layer. `game-router` loads it on every task; it governs HOW work is done (verify, complete, screenshot, fix-now) while engine and genre skills govern WHAT is built.
 - Its `scripts/verify_game.mjs` is the pack's default real-game verification loop; `playwright-game-testing` and `threejs-qa-release` add deeper QA on top of it.
 - The human layer decides taste (human-game-craft, game-humanizer); this skill decides truth. Neither replaces the other.
+
+### Apex tier (v5) — deterministic gates and researched facts
+- **Research is part of not-guessing.** When memory is thin, `build-research`
+  runs first (official docs → two independent sources → cite), then the
+  installed package still has the final say. A researched claim without a
+  source URL is still a guess.
+- **Scripts over sentiments.** Every gate that can be mechanical MUST be
+  mechanical: grep counts, report.json totals, `__gameState` assertions with
+  ranges (ammo ≤ mag, health ∈ [0,max], positions in bounds). Self-assessment
+  ("looks right") is not verification and never was.
+- **Verify the artifact that ships.** Dev passing means nothing until the
+  production build (see `single-file-html-build`) passes the same loop —
+  run `verify_game.mjs` against the built file and read ITS screenshots.
+- **Quality over speed** (`quality-first`): if the loop is slow, wait. Time
+  pressure is never grounds to skip a pillar.
