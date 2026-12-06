@@ -5,6 +5,10 @@ description: >
   tweens, squash and stretch, and knockback. Use when the game feels flat, weightless or not
   punchy, or hits and jumps should feel satisfying. Not for coyote time (`platformer`), input
   buffering (`input-systems`), camera follow (`camera-systems`) or HUD layout (`game-ui-ux`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Game feel (juice)
@@ -189,3 +193,8 @@ Last verified: 2026-11-30.
   (https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html).
 - Trauma-based shake follows Squirrel Eiserloh's GDC 2016 talk "Math for Game Programmers:
   Juicing Your Cameras With Math".
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. This is a player-visible discipline: whatever it produces is judged by `human-game-craft`, not only by "it works".
+- Anti-tell rules apply (no uniform placement, no default materials, no flat lighting, no feature-checklist design); variation and intent beat volume.
+- Every player-facing string created here (UI labels, level names, hints) must pass `game-humanizer` before the task is done.

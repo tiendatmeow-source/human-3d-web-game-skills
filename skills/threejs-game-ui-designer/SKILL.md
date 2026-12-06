@@ -1,6 +1,10 @@
 ---
 name: threejs-game-ui-designer
 description: "Design premium Three.js game UI: HUDs, menus, overlays, pause/win/lose screens, settings, icon controls, touch UI, typography, responsive layout, safe areas, text fit, and UI/world cohesion. Use for HUD and overlay layout or styling; not for 3D scene rendering, shaders, or VFX (threejs-aaa-graphics-builder, threejs-aaa-vfx-builder)."
+license: MIT
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Three.js Game UI Designer
@@ -34,3 +38,8 @@ A generic dashboard of stat cards · UI covering the player, threats, or the nex
 ## Report
 
 UI intent and states covered, files changed, target-viewport screenshots, text-fit and overlap findings, safe-area and touch-target evidence where applicable, and remaining risks. Feed these results into the lead's consolidated pass rather than rerunning unchanged game-wide checks.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Whole-game requests enter through `game-router` (which pairs you with the human layer) or `threejs-game-director` for pure Three.js builds. Do not skip the director on broad work.
+- Preserve art direction across passes: keep the one-paragraph direction from `human-game-craft` in the project notes and judge every asset against it.
+- Ship gate is the pack's four steps: playable → Human Review (`human-game-craft`) → text pass (`game-humanizer`) → QA evidence (screenshots + canvas checks, desktop and mobile).

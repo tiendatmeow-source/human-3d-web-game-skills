@@ -1,6 +1,10 @@
 ---
 name: threejs-gameplay-systems
 description: "Build and iterate playable Three.js game systems: starter scaffold, architecture, design briefs, core loops, level and encounter design, entities, input, camera, collision and physics, scoring, objectives, and kinesthetic game feel (hitstop, trauma shake, FOV punch, squash-stretch). Use for first playable slices, new Vite/TS/Three.js setups, mechanics, physics, and feel; not for custom 3D VFX shaders (threejs-aaa-vfx-builder) or art/lighting passes (threejs-aaa-graphics-builder)."
+license: MIT
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Three.js Gameplay Systems
@@ -62,3 +66,8 @@ A static demo instead of a playable loop · mechanics bolted onto a scene that w
 ## Report
 
 Behavior and controls, the three design artifacts for broad builds, architecture choices and tuned values, changed files, and what you saw when you played it. Note the physics engine, timestep, and collider strategy when physics is in scope.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Whole-game requests enter through `game-router` (which pairs you with the human layer) or `threejs-game-director` for pure Three.js builds. Do not skip the director on broad work.
+- Preserve art direction across passes: keep the one-paragraph direction from `human-game-craft` in the project notes and judge every asset against it.
+- Ship gate is the pack's four steps: playable → Human Review (`human-game-craft`) → text pass (`game-humanizer`) → QA evidence (screenshots + canvas checks, desktop and mobile).

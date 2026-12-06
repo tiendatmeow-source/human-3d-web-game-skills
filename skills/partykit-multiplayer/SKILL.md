@@ -382,3 +382,8 @@ Objects or Colyseus is a one-file change:
 - **game-asset-pipeline** — avatar sprites / previews referenced by `RemoteAvatar`.
 - **playwright-game-testing** — driving two browser contexts to test a shared room.
 - **vibe-game-workflow** — where `dev:all` and `party:deploy` fit in the studio loop.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. This workflow runs the pack's definition of done, not just "it builds": playable → Human Review (`human-game-craft`) → text pass (`game-humanizer`) → QA evidence.
+- Keep a compact project note (constraints, done, pending, next) so corrections never restart finished work.
+- Anything published or demoed (itch page, README, trailer script, patch notes) is player-facing text: run `game-humanizer`, then verify with `humanizer-score`.

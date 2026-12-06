@@ -6,6 +6,10 @@ description: >
   for a Mario- or Celeste-like, or a jump that feels floaty or laggy. Pair with the engine skill
   (`godot-2d-movement`, `phaser-arcade-physics`). Not for generic input buffering
   (`input-systems`) or juice (`game-feel`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Platformer
@@ -178,3 +182,8 @@ Last verified: 2026-11-30.
   exist in the shipped typings.
 - Jump-from-height-and-time method: Kyle Pittman, "Math for Game Programmers: Building a Better
   Jump", GDC 2016.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. Treat this genre template as defaults, not destiny: `human-game-craft` overrides uniformity (seeded variation, palette, one memorable set-piece per run/level).
+- Genre naming, tutorial text, quest/brief text, and store copy pass `game-humanizer` — genre clichés ("Eldoria", "an ancient evil") are tells to rewrite.
+- Ship gate: playable → Human Review → text pass → QA evidence (`playwright-game-testing`).

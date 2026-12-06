@@ -1,6 +1,10 @@
 ---
 name: threejs-3d-generator
 description: "Generate, texture, rig, animate, decimate, convert, and download 3D assets for Three.js games via the Tripo OpenAPI v3. Use for text-to-3D, image-to-3D, game-ready GLB/FBX hero characters, creatures, vehicles, buildings, props, weapons, auto-rigging, animation retargeting, model retexturing, and smart low-poly decimation; not for procedural kits (threejs-aaa-graphics-builder) or real-time VFX (threejs-aaa-vfx-builder). Pair with threejs-image-generator for concepts first."
+license: MIT
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Three.js 3D Generator
@@ -117,3 +121,8 @@ Improve the user's prompt with material, silhouette, camera readability, scale, 
 Inspect unpaused in-game motion after integration: clip transitions, deformation, root motion, foot sliding, and attack/contact timing. Use the QA motion pass for animated work; a successful download or skeleton check is not proof of good animation.
 
 Report task IDs, checkpoint/output paths, model version, texture and geometry settings, animations, conversion settings, Three.js import notes, renderer diagnostics before and after import, active-play screenshots, observed motion, and anything that failed. Put detailed evidence in the project artifact for the lead's consolidated report.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Whole-game requests enter through `game-router` (which pairs you with the human layer) or `threejs-game-director` for pure Three.js builds. Do not skip the director on broad work.
+- Preserve art direction across passes: keep the one-paragraph direction from `human-game-craft` in the project notes and judge every asset against it.
+- Ship gate is the pack's four steps: playable → Human Review (`human-game-craft`) → text pass (`game-humanizer`) → QA evidence (screenshots + canvas checks, desktop and mobile).

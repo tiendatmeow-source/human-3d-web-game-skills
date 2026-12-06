@@ -249,3 +249,8 @@ Endless escalating swarm + XP draft. The shape:
 - **playwright-game-testing** — driving the game headlessly to verify combat/waves.
 - **vibe-game-workflow** — the studio's Claude Code + Codex build loop.
 - Sibling genres: **tower-defense-3d**, **isometric-3d**.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. Treat this genre template as defaults, not destiny: `human-game-craft` overrides uniformity (seeded variation, palette, one memorable set-piece per run/level).
+- Genre naming, tutorial text, quest/brief text, and store copy pass `game-humanizer` — genre clichés ("Eldoria", "an ancient evil") are tells to rewrite.
+- Ship gate: playable → Human Review → text pass → QA evidence (`playwright-game-testing`).

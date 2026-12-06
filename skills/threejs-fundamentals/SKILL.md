@@ -1,6 +1,10 @@
 ---
 name: threejs-fundamentals
 description: "Three.js scene setup: scenes and fog, cameras, the renderer and tone mapping, the animation loop, object hierarchies, transforms, core math and cleanup, on WebGL or with WebGPU and TSL. Use when creating a scene from scratch, configuring a camera or renderer, handling resize, or arranging objects."
+license: MIT
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Three.js Fundamentals
@@ -493,3 +497,8 @@ renderer.setAnimationLoop(animate);
 - `threejs-postprocessing` — EffectComposer passes and the WebGPU render pipeline.
 - `threejs-performance` — measuring frame cost and cutting draw calls, memory and fill rate.
 - `threejs-react-three-fiber` — the same scene graph written as React components.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`; this skill is the verified API layer under gameplay and graphics work. Prefer it over memory when versions conflict (r186–r187 verified).
+- Teach the code you write to match the installed `three` version; warn before using an API the project's version lacks.
+- Visual output from this knowledge must still pass `human-game-craft`'s Human Review; scene labels, debug UI, and any player-facing text must pass `game-humanizer`.

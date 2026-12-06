@@ -1,6 +1,7 @@
 # 🎮 human-3d-web-game-skills
 
 **Bộ Agent Skills hoàn chỉnh giúp AI làm game 3D web edition siêu đẹp — và như NGƯỜI làm.**
+**v2.0.0** — cả 70 skills đạt chuẩn chất lượng chung (validate: 70/70 pass, 0 warnings).
 
 > 70 skills cho Claude Code · Cursor · Codex · Gemini CLI · GitHub Copilot · Windsurf · Cline · Kiro…
 > Kết hợp tinh hoa của các repo skills game 3D web tốt nhất hiện nay với lớp **humanizer/human** để game tạo ra không chỉ chạy tốt mà còn có **gu, có hồn, không mang dấu vết AI**.
@@ -49,6 +50,18 @@ claude plugin install gamecraft@human-3d-web-game-skills
 ```
 
 Sau khi cài, chỉ cần nói: *"Build a 3D endless runner web game"* — `game-router` tự lo phần còn lại.
+
+---
+
+## 🆕 Nâng cấp v2.0.0 — "the human layer is not optional"
+
+Toàn bộ 70 skills được nâng cấp theo một chuẩn chất lượng chung (xem [CHANGELOG.md](CHANGELOG.md)):
+
+- **Mọi skill** (70/70): metadata chuẩn hóa (license MIT/Apache-2.0 theo nguồn), section **Pack integration** riêng theo từng loại skill (engine giữ version discipline, creative giữ anti-tell rules, genre "template là mặc định không phải số phận", workflow giữ ship gate), trigger rõ ràng trong description.
+- **`game-router` v2**: phân tầng task (T1 fix nhanh / T2 feature / T3 whole game) với giới hạn skill nạp theo tầng; `references/routing-table.md` (ma trận route đầy đủ); `references/project-memory.md` (file `GAME-NOTE.md` mang trạng thái qua session — không bao giờ làm lại việc đã xong).
+- **`human-game-craft` v2**: catalog **40 tells / 5 họ** (visual · design · motion · audio · flow) kèm detect+fix; canvas art direction mẫu đã điền sẵn 3 phong cách; **rubric Human Review chấm điểm** 10×0–5, ngưỡng ship ≥40/50.
+- **`game-humanizer` v2**: 30 mẫu tell có rule detect + restraint; voice sheets cho 6 bề mặt; cookbook 12 cặp before/after; **script `tell_scan.py`** quét deterministic + chấm điểm 0–100 (CI-ready); bộ evals fixture.
+- **Repo tooling**: `scripts/validate.py` (quality gate toàn repo — chạy lúc này: **70 ok, 0 warnings, 0 failures**), CHANGELOG.
 
 ---
 
@@ -107,14 +120,15 @@ The game runs but it looks like an AI made it. Fix that.
 
 ```
 human-3d-web-game-skills/
-├── README.md                  ← bạn đang đọc
-├── LICENSE                    ← MIT (nội dung original)
-├── THIRD_PARTY_NOTICES.md     ← nguồn & giấy phép từng skill upstream
+├── README.md  CHANGELOG.md  LICENSE  THIRD_PARTY_NOTICES.md
 ├── install.sh                 ← cài vào mọi agent
+├── scripts/validate.py        ← quality gate: 70 skills phải pass 100%
 ├── .claude-plugin/            ← Claude Code plugin marketplace
-└── skills/                    ← 70 thư mục skill, mỗi thư mục 1 SKILL.md
-    ├── game-router/  human-game-craft/  game-humanizer/   (original)
-    ├── humanizer/  humanizer-voices/  humanizer-score/     (humanizer)
+└── skills/                    ← 70 thư mục skill chuẩn Agent Skills
+    ├── game-router/           (v2: routing-table.md + project-memory.md)
+    ├── human-game-craft/      (v2: 40 tells · art-direction canvas · review rubric)
+    ├── game-humanizer/        (v2: 30 tell patterns · voice sheets · tell_scan.py · evals)
+    ├── humanizer/  humanizer-voices/  humanizer-score/     (humanizer suite)
     ├── threejs-*/ phaser-*/ pixijs-*/                      (engine + game AAA)
     ├── game-feel/ game-ui-ux/ level-design/ …              (disciplines)
     ├── fps-shooter/ roguelike/ tower-defense-3d/ …         (genres)

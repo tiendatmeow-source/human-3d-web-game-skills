@@ -1,6 +1,10 @@
 ---
 name: threejs-animation
 description: "Keyframe, skeletal and morph-target animation, procedural motion and clip blending, on WebGL or with WebGPU and TSL. Use when animating objects, playing glTF animations, posing bones, driving morph targets, or mixing and crossfading clips."
+license: MIT
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Three.js Animation
@@ -498,3 +502,8 @@ if (skinnedMesh) skinnedMesh.material = material;
 - `threejs-fundamentals` — render loop, Timer, renderer and scene setup
 - `threejs-loaders` — loading glTF models and their animation clips
 - `threejs-shaders` — GPU vertex displacement with TSL or ShaderMaterial
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`; this skill is the verified API layer under gameplay and graphics work. Prefer it over memory when versions conflict (r186–r187 verified).
+- Teach the code you write to match the installed `three` version; warn before using an API the project's version lacks.
+- Visual output from this knowledge must still pass `human-game-craft`'s Human Review; scene labels, debug UI, and any player-facing text must pass `game-humanizer`.

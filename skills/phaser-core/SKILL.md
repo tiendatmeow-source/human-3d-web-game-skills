@@ -5,6 +5,10 @@ description: >
   loader, scene transitions and Phaser 3 to 4 migration. Use when code imports phaser, or on a
   black screen, assets undefined in create, or a HUD scene behind the game. Not for colliders
   (`phaser-arcade-physics`), HUD layout (`game-ui-ux`) or PixiJS (`pixijs-rendering`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Phaser 4 core
@@ -249,3 +253,8 @@ Last verified: 2026-11-30.
   [Phaser 4 migration guide](https://github.com/phaserjs/phaser/blob/v4.0.0/changelog/v4/4.0/MIGRATION-GUIDE.md),
   [Phaser 3 to 4 article](https://phaser.io/news/2026/04/migrating-from-phaser-3-to-phaser-4-what-you-need-to-know),
   [v4.2.1 source](https://github.com/phaserjs/phaser/tree/v4.2.1/src).
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`; load this skill when the router names you. Stay on the project's pinned engine version (Three.js r186+ APIs: `outputColorSpace`, `three/addons`, `Timer`).
+- Code produced here obeys pack version discipline: one `setAnimationLoop`, delta-time motion, dispose on removal, pixelRatio capped at 2.
+- Any player-visible scene change must later survive the Human Review in `human-game-craft`; any string a player reads must pass `game-humanizer`.

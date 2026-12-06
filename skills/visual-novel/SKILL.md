@@ -5,6 +5,10 @@ description: >
   save-anywhere, backlog, skip-read-only and typewriter text. Use for a VN or dating sim, or loads
   at the wrong line, skip running through unread text or an unreachable ending. Not for dialogue
   in a larger game or Ink and Yarn (`dialogue-systems`) or text box widgets (`godot-ui-control`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Visual novel
@@ -135,3 +139,8 @@ Last verified: 2026-11-30.
   https://github.com/YarnSpinnerTool/YarnSpinner-Unity/releases/tag/v3.3.2);
   `DialogueRunner.Dialogue.CurrentNode` (refs §4) still exists in it.
 - Reading speed and words-per-hour figures are rough design estimates.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. Treat this genre template as defaults, not destiny: `human-game-craft` overrides uniformity (seeded variation, palette, one memorable set-piece per run/level).
+- Genre naming, tutorial text, quest/brief text, and store copy pass `game-humanizer` — genre clichés ("Eldoria", "an ancient evil") are tells to rewrite.
+- Ship gate: playable → Human Review → text pass → QA evidence (`playwright-game-testing`).

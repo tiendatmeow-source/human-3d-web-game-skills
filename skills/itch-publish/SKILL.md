@@ -5,6 +5,10 @@ description: >
   channel platform tags, HTML5 builds, --userversion and CI uploads. Use for "upload to itch", an
   HTML5 game that downloads instead of playing, a blank or 403 web build, or "invalid target". Not
   for Steam (`steam-publish`) or jam scope (`game-jam`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # itch.io Publish (butler)
@@ -167,3 +171,8 @@ Last verified: 2026-11-30.
   [HTML5 uploads](https://itch.io/docs/creators/html5),
   [quality guidelines](https://itch.io/docs/creators/quality-guidelines),
   [access control](https://itch.io/docs/creators/access-control).
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. This workflow runs the pack's definition of done, not just "it builds": playable → Human Review (`human-game-craft`) → text pass (`game-humanizer`) → QA evidence.
+- Keep a compact project note (constraints, done, pending, next) so corrections never restart finished work.
+- Anything published or demoed (itch page, README, trailer script, patch notes) is player-facing text: run `game-humanizer`, then verify with `humanizer-score`.

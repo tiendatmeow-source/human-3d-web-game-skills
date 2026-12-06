@@ -6,6 +6,10 @@ description: >
   agents stuck on corners or AI that sees through walls. Not for BT or utility code
   (`ai-behavior-trees-utility-ai`), Unreal AI (`unreal-behavior-trees`) or Unity NavMesh
   (`unity-navmesh`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Game AI architecture
@@ -130,3 +134,8 @@ Last verified: 2026-11-11.
   (https://docs.godotengine.org/en/4.7/classes/class_astargrid2d.html).
 - Godot 4.7 `NavigationAgent2D`: `avoidance_enabled`, `velocity`, `velocity_computed`
   (https://docs.godotengine.org/en/4.7/classes/class_navigationagent2d.html).
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. Keep simulation and feedback separate (shake moves the camera, hit-stop scales time) so polish never corrupts the gameplay state.
+- Tunable values live in one config block; never bury magic numbers in systems code.
+- Player-facing strings from this skill (settings names, save-slot labels, status messages) must pass `game-humanizer`; config vocabulary must not leak to players.

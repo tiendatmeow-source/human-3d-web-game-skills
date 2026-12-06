@@ -1,6 +1,10 @@
 ---
 name: threejs-materials
 description: "Choosing and configuring three.js materials - unlit, diffuse, specular, PBR, toon, point and line materials - shared properties like blending and stencil, environment response, and the WebGPU node-material and TSL equivalents. Use when styling meshes or tuning material behavior."
+license: MIT
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Three.js Materials
@@ -498,3 +502,8 @@ scene.add(points);
 - `threejs-textures` - loading, color spaces, filters and channels in depth
 - `threejs-shaders` - GLSL authoring, shader chunks and debugging under WebGLRenderer
 - `threejs-lighting` - lights, shadows and how they interact with materials
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`; this skill is the verified API layer under gameplay and graphics work. Prefer it over memory when versions conflict (r186–r187 verified).
+- Teach the code you write to match the installed `three` version; warn before using an API the project's version lacks.
+- Visual output from this knowledge must still pass `human-game-craft`'s Human Review; scene labels, debug UI, and any player-facing text must pass `game-humanizer`.

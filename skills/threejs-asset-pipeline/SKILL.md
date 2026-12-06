@@ -1,6 +1,10 @@
 ---
 name: threejs-asset-pipeline
 description: "Shrinking glTF assets for three.js with gltf-transform: inspect, validate and optimize commands, Draco, meshopt and quantization, KTX2, WebP and AVIF textures, the loader setup each output needs, and gltfjsx for React. Use when compressing, optimizing or validating 3D models before loading them."
+license: MIT
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Three.js Asset Pipeline
@@ -237,3 +241,8 @@ scene.add(gltf.scene);
 - `threejs-loaders` - the runtime side: loading progress, caching, cloning skinned models and disposal of what the pipeline produces.
 - `threejs-react-three-fiber` - the React app around a gltfjsx component: Canvas, useGLTF, Suspense and drei helpers.
 - `threejs-performance` - measuring what the pipeline bought: draw calls, GPU memory and renderer.info.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`; this skill is the verified API layer under gameplay and graphics work. Prefer it over memory when versions conflict (r186–r187 verified).
+- Teach the code you write to match the installed `three` version; warn before using an API the project's version lacks.
+- Visual output from this knowledge must still pass `human-game-craft`'s Human Review; scene labels, debug UI, and any player-facing text must pass `game-humanizer`.

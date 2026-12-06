@@ -1,6 +1,10 @@
 ---
 name: threejs-image-generator
 description: "Generate and edit 2D image assets for Three.js games with Google's Gemini image API: concept sheets, image-to-3D inputs, texture and material references, sky and background plates, decals, logos, icons, GUI art, title and menu art, and marketing stills. Use for 2D asset creation or image editing; not for runtime procedural VFX noise/flowmaps (threejs-aaa-vfx-builder) or 3D mesh generation (threejs-3d-generator)."
+license: MIT
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Three.js Image Generator
@@ -97,3 +101,8 @@ For coordinated games use `threejs-game-director/references/asset-recovery.md`. 
 ## Report
 
 Prompt and purpose, output path, resolution, whether it was used directly, edited further, or handed to `threejs-3d-generator`, and any remaining work such as compression, UV assignment, alpha cleanup, or atlas packing.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Whole-game requests enter through `game-router` (which pairs you with the human layer) or `threejs-game-director` for pure Three.js builds. Do not skip the director on broad work.
+- Preserve art direction across passes: keep the one-paragraph direction from `human-game-craft` in the project notes and judge every asset against it.
+- Ship gate is the pack's four steps: playable → Human Review (`human-game-craft`) → text pass (`game-humanizer`) → QA evidence (screenshots + canvas checks, desktop and mobile).

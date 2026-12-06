@@ -6,6 +6,10 @@ description: >
   gates, or players get lost or a key sits behind its own door. Not for generation
   (`procedural-gen`), painting tiles (`godot-tilemap`, `unity-tilemap-2d`) or jump tuning
   (`platformer`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Level design
@@ -238,3 +242,8 @@ Last verified: 2026-11-11.
   `bake_static_mesh()` and `bake_collision_shape()` turn it into static resources
   (https://github.com/godotengine/godot/blob/4.7-stable/modules/csg/doc_classes/CSGShape3D.xml).
 - The jump measurement, pacing check and reachability check were run on Godot 4.7.2 headless.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. This is a player-visible discipline: whatever it produces is judged by `human-game-craft`, not only by "it works".
+- Anti-tell rules apply (no uniform placement, no default materials, no flat lighting, no feature-checklist design); variation and intent beat volume.
+- Every player-facing string created here (UI labels, level names, hints) must pass `game-humanizer` before the task is done.

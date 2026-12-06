@@ -6,6 +6,10 @@ description: >
   NetHack- or Hades-style games, or runs that feel cheap. Pair with `procedural-gen` for dungeon
   generation and `save-systems` for run vs meta saves. Not for roguelike deckbuilders
   (`card-game`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Roguelike
@@ -121,3 +125,8 @@ Last verified: 2026-11-30.
   `tcod.map.compute_fov(..., algorithm=...)` (https://python-tcod.readthedocs.io/en/latest/tcod/map.html).
 - Berlin Interpretation: https://www.roguebasin.com/index.php/Berlin_Interpretation (2008).
 - Symmetric shadowcasting: Albert Ford, 2020, https://www.albertford.com/shadowcasting/.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. Treat this genre template as defaults, not destiny: `human-game-craft` overrides uniformity (seeded variation, palette, one memorable set-piece per run/level).
+- Genre naming, tutorial text, quest/brief text, and store copy pass `game-humanizer` — genre clichés ("Eldoria", "an ancient evil") are tells to rewrite.
+- Ship gate: playable → Human Review → text pass → QA evidence (`playwright-game-testing`).

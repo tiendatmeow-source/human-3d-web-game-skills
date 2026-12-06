@@ -1,6 +1,10 @@
 ---
 name: threejs-shaders
 description: "Custom GLSL vertex and fragment shaders: uniforms, varyings, shader chunks, extending built-in materials, instanced attributes, plus the same effects as node materials with TSL on WebGPU. Use when writing a shader, a custom material or effect, moving vertices in a shader, or porting GLSL to TSL."
+license: MIT
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Three.js Shaders
@@ -495,3 +499,8 @@ Rewrite GLSL functions as `Fn`s instead of pasting shader strings: `glslFn` runs
 - `threejs-materials` — built-in materials and their texture maps, when a standard material already does the job
 - `threejs-textures` — loading textures, color spaces and UV channels for maps sampled in shaders
 - `threejs-postprocessing` — full-screen passes (bloom, outline) instead of per-object shaders
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`; this skill is the verified API layer under gameplay and graphics work. Prefer it over memory when versions conflict (r186–r187 verified).
+- Teach the code you write to match the installed `three` version; warn before using an API the project's version lacks.
+- Visual output from this knowledge must still pass `human-game-craft`'s Human Review; scene labels, debug UI, and any player-facing text must pass `game-humanizer`.

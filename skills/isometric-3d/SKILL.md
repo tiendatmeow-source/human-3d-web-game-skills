@@ -415,3 +415,8 @@ See `reference/IsoCameraSystem.ts`, `reference/TileGrid.ts`, and
 - **game-asset-pipeline** — the `assets.json` manifest for tile/unit models.
 - **playwright-game-testing** — unit-test the pure `TileGrid` / `pathfinding` helpers.
 - **vibe-game-workflow** — how to drive all of this with Claude Code + Codex.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. Treat this genre template as defaults, not destiny: `human-game-craft` overrides uniformity (seeded variation, palette, one memorable set-piece per run/level).
+- Genre naming, tutorial text, quest/brief text, and store copy pass `game-humanizer` — genre clichés ("Eldoria", "an ancient evil") are tells to rewrite.
+- Ship gate: playable → Human Review → text pass → QA evidence (`playwright-game-testing`).

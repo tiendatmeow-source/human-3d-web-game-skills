@@ -16,6 +16,9 @@ description: |
   endings that resolve inside a character's head.
 license: MIT
 compatibility: any-agent
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Humanizer
@@ -134,3 +137,8 @@ Never use this skill to help someone misrepresent authorship where authorship is
 - `references/patterns.md` — the full pattern catalogue with before/after for each. Read when a flag needs explaining or when editing by hand.
 - `references/scoring.md` — how the score is built, what each flag weighs, how the cluster rule and human-signal credit work, and how to tune thresholds.
 - `references/platform-copy.md` — read only for social and marketing copy. Platform distribution mechanics that matter more than register: fold lengths, link penalties, engagement bait, hook construction.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Game text goes to `game-humanizer` first — it knows game-specific tells (placeholder lore, manual-style tutorials, config-panel UI, generic fantasy naming). Use THIS skill for general prose outside the game (blogs, emails, docs).
+- Prefer one humanizer per text, then verify with `humanizer-score` (0–100, aim for 70+). Facts always beat style: never invent, never lose a claim.
+- For the game itself (art, feel, design), `human-game-craft` governs — text polish alone cannot save an AI-looking game.

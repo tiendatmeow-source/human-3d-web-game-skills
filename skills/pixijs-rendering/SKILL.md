@@ -5,6 +5,10 @@ description: >
   Container and Sprite scene graph, pointer dragging and v7-to-v8 migration. Use when a game or
   playable ad uses pixi.js, or on a blank canvas, clicks not firing, or drag stopping at the
   sprite edge. Not for dashboards or charts, Phaser (`phaser-core`) or 3D (`threejs-scene-setup`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # PixiJS 8 rendering for games
@@ -235,3 +239,8 @@ Last verified: 2026-11-30 against pixi.js 8.23.0 (npm `latest`, released 2026-11
   [PixiJS v8 migration guide](https://pixijs.com/8.x/guides/migrations/v8),
   [Quick Start](https://pixijs.com/8.x/guides/getting-started/quick-start),
   `npm view pixi.js dist-tags`.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`; load this skill when the router names you. Stay on the project's pinned engine version (Three.js r186+ APIs: `outputColorSpace`, `three/addons`, `Timer`).
+- Code produced here obeys pack version discipline: one `setAnimationLoop`, delta-time motion, dispose on removal, pixelRatio capped at 2.
+- Any player-visible scene change must later survive the Human Review in `human-game-craft`; any string a player reads must pass `game-humanizer`.

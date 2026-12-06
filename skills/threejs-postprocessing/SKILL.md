@@ -1,6 +1,10 @@
 ---
 name: threejs-postprocessing
 description: "Three.js post-processing: composer pass chains, built-in renderer effects, and the WebGPU/TSL node pipeline — bloom, depth of field, ambient occlusion, custom screen effects. Use when adding visual effects, color grading, blur, glow, or screen-space shaders, on WebGL or with WebGPU and TSL."
+license: MIT
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Three.js Post-Processing
@@ -495,3 +499,8 @@ Selective bloom needs no layer trick here: add `emissive` (from `three/tsl`) to 
 - `threejs-fundamentals` — renderer creation, sizing, color spaces and the animation loop.
 - `threejs-shaders` — GLSL ShaderMaterial authoring and the TSL node language for custom effects.
 - `threejs-textures` — render targets and using a post-processed image as a texture.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`; this skill is the verified API layer under gameplay and graphics work. Prefer it over memory when versions conflict (r186–r187 verified).
+- Teach the code you write to match the installed `three` version; warn before using an API the project's version lacks.
+- Visual output from this knowledge must still pass `human-game-craft`'s Human Review; scene labels, debug UI, and any player-facing text must pass `game-humanizer`.

@@ -5,6 +5,10 @@ description: >
   clock, keeps a cut list and checks the build before submitting. Use for Ludum Dare, GMTK, Global
   Game Jam or any itch.io jam, a 48-hour game, or "we're behind, what do we cut". Not for untimed
   experiments (`prototype-fast`) or upload commands (`itch-publish`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Game Jam
@@ -174,3 +178,8 @@ being entered.
   [Ludum Dare end date (Game Developer)](https://www.gamedeveloper.com/production/ludum-dare-will-officially-end-in-october-2028),
   [GMTK Game Jam 2027](https://itch.io/jam/gmtk-2027),
   [GGJ policies](https://globalgamejam.org/policies), [GGJ upload guide](https://globalgamejam.org/upload-your-game), [GGJ](https://globalgamejam.org/).
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. This workflow runs the pack's definition of done, not just "it builds": playable → Human Review (`human-game-craft`) → text pass (`game-humanizer`) → QA evidence.
+- Keep a compact project note (constraints, done, pending, next) so corrections never restart finished work.
+- Anything published or demoed (itch page, README, trailer script, patch notes) is player-facing text: run `game-humanizer`, then verify with `humanizer-score`.

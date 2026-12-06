@@ -6,6 +6,10 @@ description: >
   generator, WFC or Perlin terrain, or seeds that give different maps. Not for roguelike run
   structure (`roguelike`), deckbuilders (`card-game`) or painting tiles (`godot-tilemap`,
   `unity-tilemap-2d`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Procedural generation
@@ -210,3 +214,8 @@ Last verified: 2026-11-11.
   `rand_weighted` exists; `FastNoiseLite.frequency` defaults to 0.01
   (https://github.com/godotengine/godot/blob/4.7-stable/doc/classes/RandomNumberGenerator.xml).
 - The seed sweep and SplitMix64 outputs were run on Python 3.12.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. This is a player-visible discipline: whatever it produces is judged by `human-game-craft`, not only by "it works".
+- Anti-tell rules apply (no uniform placement, no default materials, no flat lighting, no feature-checklist design); variation and intent beat volume.
+- Every player-facing string created here (UI labels, level names, hints) must pass `game-humanizer` before the task is done.

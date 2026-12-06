@@ -5,6 +5,10 @@ description: >
   mechanic fun?": a one-question brief, a greybox, a debug HUD, a playtest and a keep, kill or
   retune call. Use for "prototype this", "just get something playable" or whether to keep
   prototype code. Not for a timed jam (`game-jam`) or level blockouts (`level-design`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Prototype Fast
@@ -121,3 +125,8 @@ Run these yourself before handing the prototype to the user:
 - `game-feel`: juice, only after the verb is proven.
 - Engine cores (`godot-gdscript`, `phaser-core`, `love2d-core`, `unity-csharp-scripting`, ...)
   for the greybox itself and for the rewrite after a keep.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. This workflow runs the pack's definition of done, not just "it builds": playable → Human Review (`human-game-craft`) → text pass (`game-humanizer`) → QA evidence.
+- Keep a compact project note (constraints, done, pending, next) so corrections never restart finished work.
+- Anything published or demoed (itch page, README, trailer script, patch notes) is player-facing text: run `game-humanizer`, then verify with `humanizer-score`.

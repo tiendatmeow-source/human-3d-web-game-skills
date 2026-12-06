@@ -1,6 +1,10 @@
 ---
 name: threejs-loaders
 description: "Loading three.js assets: glTF with Draco, meshopt and KTX2 compression, other model formats, textures, HDR and EXR environments, progress, caching, cloning and disposal. Use when loading 3D models, textures or environment maps, or managing loading progress, on WebGL or with WebGPU and TSL."
+license: MIT
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Three.js Loaders
@@ -498,3 +502,8 @@ function animate() { renderer.render(scene, camera); } renderer.setAnimationLoop
 - `threejs-textures` and `threejs-materials` - texture properties and color spaces, and adjusting the materials loaded models come with
 - `threejs-asset-pipeline` - compressing and optimizing glTF files before they reach these loaders
 - `threejs-animation` - AnimationMixer, clips and skinned-mesh playback
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`; this skill is the verified API layer under gameplay and graphics work. Prefer it over memory when versions conflict (r186–r187 verified).
+- Teach the code you write to match the installed `three` version; warn before using an API the project's version lacks.
+- Visual output from this knowledge must still pass `human-game-craft`'s Human Review; scene labels, debug UI, and any player-facing text must pass `game-humanizer`.

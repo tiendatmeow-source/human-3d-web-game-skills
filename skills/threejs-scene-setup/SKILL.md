@@ -5,6 +5,10 @@ description: >
   and WebGLRenderer, setAnimationLoop with Timer, resize, OrbitControls and WebGPURenderer. Use on
   "Failed to resolve module specifier three", a black canvas or nothing animating. Not for GLB
   loading (`threejs-gltf-loading`), materials (`threejs-materials-lighting`) or React Three Fiber.
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # three.js scene setup
@@ -247,3 +251,8 @@ Last verified: 2026-11-30 against three r187 (npm `three@0.187.0`, published 202
   [r187 Timer.js](https://github.com/mrdoob/three.js/blob/r187/src/core/Timer.js),
   [r187 responsive rendering manual](https://github.com/mrdoob/three.js/blob/r187/manual/pages/responsive.html),
   [WebGLRenderer.js context handling](https://github.com/mrdoob/three.js/blob/r187/src/renderers/WebGLRenderer.js).
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`; load this skill when the router names you. Stay on the project's pinned engine version (Three.js r186+ APIs: `outputColorSpace`, `three/addons`, `Timer`).
+- Code produced here obeys pack version discipline: one `setAnimationLoop`, delta-time motion, dispose on removal, pixelRatio capped at 2.
+- Any player-visible scene change must later survive the Human Review in `human-game-craft`; any string a player reads must pass `game-humanizer`.

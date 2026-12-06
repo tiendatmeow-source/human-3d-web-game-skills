@@ -10,6 +10,10 @@ allowed-tools:
   - Grep
   - Glob
   - AskUserQuestion
+license: MIT
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Humanizer: Make Text Sound Like a Human Wrote It
@@ -441,3 +445,8 @@ To make an agent write clean by default, not only when you invoke `/humanizer`, 
 ---
 
 *Write like a human. Be weird, specific, inconsistent.*
+
+## Pack integration (human-3d-web-game-skills v2)
+- Game text goes to `game-humanizer` first — it knows game-specific tells (placeholder lore, manual-style tutorials, config-panel UI, generic fantasy naming). Use THIS skill for general prose outside the game (blogs, emails, docs).
+- Prefer one humanizer per text, then verify with `humanizer-score` (0–100, aim for 70+). Facts always beat style: never invent, never lose a claim.
+- For the game itself (art, feel, design), `human-game-craft` governs — text polish alone cannot save an AI-looking game.

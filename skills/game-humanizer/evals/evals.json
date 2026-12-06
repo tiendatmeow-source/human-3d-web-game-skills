@@ -1,0 +1,34 @@
+{
+  "skill": "game-humanizer",
+  "version": "2.0.0",
+  "evals": [
+    {
+      "name": "store-copy-rewrite",
+      "fixture_before": "fixtures/store_before.md",
+      "fixture_after": "fixtures/store_after.md",
+      "expect": [
+        "facts preserved: 50 routes/levels, 10 weapons OR boss content, 3-4h scope honest",
+        "no tells 1-8 from references/tell-patterns.md remain",
+        "sentence 1 contains the core verb of the game",
+        "no invented lore names"
+      ],
+      "scoring": "humanizer-score >= 70 on the after text; tell_scan.py exits 0"
+    },
+    {
+      "name": "tell-scan-fixture",
+      "fixture_before": "fixtures/store_before.md",
+      "expect": [
+        "tell_scan flags at least: Not-X-but-Y, rule-of-three or feature list, sales superlatives, stock AI vocabulary, one-line closer",
+        "score < 70 on before text"
+      ]
+    },
+    {
+      "name": "no-invention-rule",
+      "input": "any",
+      "expect": [
+        "rewrite never adds a proper noun absent from the source or game data",
+        "missing world detail is flagged to the user, not fabricated"
+      ]
+    }
+  ]
+}

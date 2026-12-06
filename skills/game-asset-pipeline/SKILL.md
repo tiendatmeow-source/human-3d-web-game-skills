@@ -189,3 +189,8 @@ manifest's license fields as the studio's content ledger.
   for syncing avatar ids across clients.
 - **vibe-game-workflow** — where generate/optimize/register fits the streamed build loop.
 - **playwright-game-testing** — assert assets load (no missing-id throws) in CI.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. This workflow runs the pack's definition of done, not just "it builds": playable → Human Review (`human-game-craft`) → text pass (`game-humanizer`) → QA evidence.
+- Keep a compact project note (constraints, done, pending, next) so corrections never restart finished work.
+- Anything published or demoed (itch page, README, trailer script, patch notes) is player-facing text: run `game-humanizer`, then verify with `humanizer-score`.

@@ -6,6 +6,10 @@ description: >
   the camera lags, jitters while following, shows past the level edge, clips through walls or
   changes with frame rate. Not for shake (`game-feel`) or physics timestep jitter
   (`physics-tuning`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Camera systems
@@ -179,3 +183,8 @@ Last verified: 2026-11-30.
 - PhantomCamera (Godot addon) latest release v0.12, 17 November 2026 (needs Godot 4.4+;
   `dead_zone_width`/`dead_zone_height` became `Vector2`)
   (https://github.com/ramokz/phantom-camera/releases/tag/v0.12).
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. This is a player-visible discipline: whatever it produces is judged by `human-game-craft`, not only by "it works".
+- Anti-tell rules apply (no uniform placement, no default materials, no flat lighting, no feature-checklist design); variation and intent beat volume.
+- Every player-facing string created here (UI labels, level names, hints) must pass `game-humanizer` before the task is done.

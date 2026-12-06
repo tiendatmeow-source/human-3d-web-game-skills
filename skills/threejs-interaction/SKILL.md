@@ -1,6 +1,10 @@
 ---
 name: threejs-interaction
 description: "Picking with raycasting, camera controls, transform gizmos, drag, hover and box selection for three.js, identical under WebGL and WebGPU. Use when handling mouse, touch or keyboard input, detecting clicks on 3D objects, adding camera controls, or making scene objects interactive."
+license: MIT
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Three.js Interaction
@@ -498,3 +502,8 @@ renderer.setAnimationLoop(function animate() {
 - `threejs-postprocessing` - outline and bloom effects for selection highlights
 - `threejs-loaders` - loading the glTF models you make interactive
 - `threejs-react-three-fiber` - pointer-event props and drei controls when the scene is written in React
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`; this skill is the verified API layer under gameplay and graphics work. Prefer it over memory when versions conflict (r186–r187 verified).
+- Teach the code you write to match the installed `three` version; warn before using an API the project's version lacks.
+- Visual output from this knowledge must still pass `human-game-craft`'s Human Review; scene labels, debug UI, and any player-facing text must pass `game-humanizer`.

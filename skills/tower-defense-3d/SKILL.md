@@ -685,3 +685,8 @@ private update(delta: number) {
 - `isometric-3d` — a sibling fixed-camera mode; shares the mouse-pick-onto-ground-plane pattern.
 - `playwright-game-testing` — drive clicks on the build grid and assert gold/base/wave HUD values.
 - `vibe-game-workflow` — the studio loop for vibe-coding a new game like this with Claude Code + Codex.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. Treat this genre template as defaults, not destiny: `human-game-craft` overrides uniformity (seeded variation, palette, one memorable set-piece per run/level).
+- Genre naming, tutorial text, quest/brief text, and store copy pass `game-humanizer` — genre clichés ("Eldoria", "an ancient evil") are tells to rewrite.
+- Ship gate: playable → Human Review → text pass → QA evidence (`playwright-game-testing`).

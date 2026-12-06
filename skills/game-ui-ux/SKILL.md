@@ -6,6 +6,10 @@ description: >
   for menus, health bars or inventory screens that break on ultrawide or phones. Pair with
   `godot-ui-control` or `roblox-ui`. Not for button juice (`game-feel`) or rebinding
   (`input-systems`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Game UI/UX
@@ -185,3 +189,8 @@ Last verified: 2026-11-30.
   `InputSystemUIInputModule` replaces `StandaloneInputModule`
   (https://docs.unity3d.com/Packages/com.unity.inputsystem@1.19/manual/UISupport.html;
   https://packages.unity.com/com.unity.inputsystem).
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. This is a player-visible discipline: whatever it produces is judged by `human-game-craft`, not only by "it works".
+- Anti-tell rules apply (no uniform placement, no default materials, no flat lighting, no feature-checklist design); variation and intent beat volume.
+- Every player-facing string created here (UI labels, level names, hints) must pass `game-humanizer` before the task is done.

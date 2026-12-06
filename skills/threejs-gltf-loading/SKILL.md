@@ -5,6 +5,10 @@ description: >
   and KTX2 decoders, AnimationMixer cross-fades and SkeletonUtils clones. Use when a model is
   invisible or tiny, decoder files 404, animations never play, or clones share one skeleton. Not
   for scene setup (`threejs-scene-setup`) or lighting (`threejs-materials-lighting`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # three.js glTF loading
@@ -220,3 +224,8 @@ Last verified: 2026-11-30 against three r187 (npm `three@0.187.0`, published 202
   [r187 DRACOLoader.js](https://github.com/mrdoob/three.js/blob/r187/examples/jsm/loaders/DRACOLoader.js),
   [r187 GLTFLoader.js](https://github.com/mrdoob/three.js/blob/r187/examples/jsm/loaders/GLTFLoader.js),
   [glTF Transform CLI](https://gltf-transform.dev/cli), `npx @gltf-transform/cli optimize --help`.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`; load this skill when the router names you. Stay on the project's pinned engine version (Three.js r186+ APIs: `outputColorSpace`, `three/addons`, `Timer`).
+- Code produced here obeys pack version discipline: one `setAnimationLoop`, delta-time motion, dispose on removal, pixelRatio capped at 2.
+- Any player-visible scene change must later survive the Human Review in `human-game-craft`; any string a player reads must pass `game-humanizer`.

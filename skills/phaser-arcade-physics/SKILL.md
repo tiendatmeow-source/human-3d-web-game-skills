@@ -6,6 +6,10 @@ description: >
   sprite that ignores physics, onFloor() always false or bodies passing through walls. Not for
   scenes and the loader (`phaser-core`), coyote time (`platformer`) or tunnelling theory
   (`physics-tuning`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Phaser 4 Arcade Physics
@@ -208,3 +212,8 @@ Last verified: 2026-11-30 against Phaser 4.2.1 (npm `latest`, published 2026-07-
 - Sources: [Arcade World.js](https://github.com/phaserjs/phaser/blob/v4.2.1/src/physics/arcade/World.js),
   [Arcade Body.js](https://github.com/phaserjs/phaser/blob/v4.2.1/src/physics/arcade/Body.js),
   `npm view phaser dist-tags`.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`; load this skill when the router names you. Stay on the project's pinned engine version (Three.js r186+ APIs: `outputColorSpace`, `three/addons`, `Timer`).
+- Code produced here obeys pack version discipline: one `setAnimationLoop`, delta-time motion, dispose on removal, pixelRatio capped at 2.
+- Any player-visible scene change must later survive the Human Review in `human-game-craft`; any string a player reads must pass `game-humanizer`.

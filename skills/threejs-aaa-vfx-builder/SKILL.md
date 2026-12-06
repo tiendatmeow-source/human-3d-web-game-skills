@@ -1,6 +1,10 @@
 ---
 name: threejs-aaa-vfx-builder
 description: "Author AAA real-time Three.js game VFX: combat abilities, spells, weapon fire, melee slashes, explosions, shields, portals, boosts, and environmental FX. Covers 5-beat choreography, anti-circle 3D topology diversity, 2-pass HDR DepthTexture soft particles and contact rims, procedural noise/curl-flowmap atlases, NaN-safe stylized shaders, dynamic trails and fractal lightning, bone-anchored cast/muzzle anticipation, and optical shockwave/heat-haze/lensing/impact-frame post passes. Use when building or upgrading game VFX; not for base hero/world modeling (threejs-aaa-graphics-builder) or core gameplay/hitstop mechanics (threejs-gameplay-systems)."
+license: MIT
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Three.js AAA VFX Builder
@@ -64,3 +68,8 @@ Stay inside the game's render budget (`threejs-aaa-graphics-builder/references/t
 ## Report
 
 Return the VFX inventory (topologies, palettes, beat timings), shared pipeline changes (depth pre-pass, HDR bloom, `ImpactPostPass`, mobile fallback), active-play + motion evidence covering anticipation/impact/aftermath, peak vs idle renderer diagnostics, and any reduced-motion or budget tradeoffs to the lead for the consolidated verification pass.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Whole-game requests enter through `game-router` (which pairs you with the human layer) or `threejs-game-director` for pure Three.js builds. Do not skip the director on broad work.
+- Preserve art direction across passes: keep the one-paragraph direction from `human-game-craft` in the project notes and judge every asset against it.
+- Ship gate is the pack's four steps: playable → Human Review (`human-game-craft`) → text pass (`game-humanizer`) → QA evidence (screenshots + canvas checks, desktop and mobile).

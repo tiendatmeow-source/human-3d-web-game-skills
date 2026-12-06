@@ -5,6 +5,10 @@ description: >
   priorities, armoured and flying counters, and the gold economy, with a wave-curve checker. Use
   for a Bloons- or Kingdom Rush-like, or late waves that are impossible or trivial or a dominant
   tower. Not for pathfinding (`game-ai`) or survival base building (`survival-crafting`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Tower defense
@@ -117,3 +121,8 @@ Last verified: 2026-11-30.
   to true, so set it to false for leak detection.
 - Curve figures (1.15 holds, 1.25 walls) come from running the bundled checker on its `--help`
   example (the same spec the tests use), not from a shipped game.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. Treat this genre template as defaults, not destiny: `human-game-craft` overrides uniformity (seeded variation, palette, one memorable set-piece per run/level).
+- Genre naming, tutorial text, quest/brief text, and store copy pass `game-humanizer` — genre clichés ("Eldoria", "an ancient evil") are tells to rewrite.
+- Ship gate: playable → Human Review → text pass → QA evidence (`playwright-game-testing`).

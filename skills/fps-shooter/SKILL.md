@@ -6,6 +6,10 @@ description: >
   Counter-Strike-like, or guns that feel weak or shots that do not register. Not for the camera
   rig (`camera-systems`), shake and hit-stop (`game-feel`) or raycast APIs (`godot-physics`,
   `unity-physics`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # FPS shooter
@@ -139,3 +143,8 @@ Last verified: 2026-11-11.
 - Godot 4.7.2 `Camera3D.fov` default 75, vertical under the default `keep_aspect`
   (doc/classes/Camera3D.xml).
 - TTK bands, falloff and reaction ranges are design starting points.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. Treat this genre template as defaults, not destiny: `human-game-craft` overrides uniformity (seeded variation, palette, one memorable set-piece per run/level).
+- Genre naming, tutorial text, quest/brief text, and store copy pass `game-humanizer` — genre clichés ("Eldoria", "an ancient evil") are tells to rewrite.
+- Ship gate: playable → Human Review → text pass → QA evidence (`playwright-game-testing`).

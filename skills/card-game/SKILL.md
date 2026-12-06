@@ -6,6 +6,10 @@ description: >
   TCG, or cards that duplicate or streaky shuffles. Pair with the engine skill for card data and
   hand UI (`godot-resources`, `godot-ui-control`, `unity-scriptableobjects`). Not for grid
   crawlers (`roguelike`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Card game
@@ -159,3 +163,8 @@ Last verified: 2026-11-11.
 - Magic deck limits: Comprehensive Rules section 100.2 (https://magic.wizards.com/en/rules).
 - Hypergeometric figures computed with `math.comb` (60 cards, 4 copies: 39.9% in 7, 52.8% in 10).
 - Per-engine RNG calls in the reference were checked for Godot 4.7, Unity 6.3 and Phaser 4.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. Treat this genre template as defaults, not destiny: `human-game-craft` overrides uniformity (seeded variation, palette, one memorable set-piece per run/level).
+- Genre naming, tutorial text, quest/brief text, and store copy pass `game-humanizer` — genre clichés ("Eldoria", "an ancient evil") are tells to rewrite.
+- Ship gate: playable → Human Review → text pass → QA evidence (`playwright-game-testing`).

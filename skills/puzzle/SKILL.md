@@ -5,6 +5,10 @@ description: >
   unique-solution grids (nonogram, Sudoku), exact undo and solver-checked levels. Use for a Candy
   Crush-like, Sokoban or Picross, or broken cascades, drifting undo or unsolvable levels. Not for
   physics puzzlers (`platformer`, `physics-tuning`) or card games (`card-game`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Puzzle
@@ -116,3 +120,8 @@ Last verified: 2026-11-11.
 - Simon Tatham's Mines "Ensure solubility" option, on by default:
   https://www.chiark.greenend.org.uk/~sgtatham/puzzles/doc/mines.html.
 - Match-3 board size, colour count and hint delay are common practice, not measured.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. Treat this genre template as defaults, not destiny: `human-game-craft` overrides uniformity (seeded variation, palette, one memorable set-piece per run/level).
+- Genre naming, tutorial text, quest/brief text, and store copy pass `game-humanizer` — genre clichés ("Eldoria", "an ancient evil") are tells to rewrite.
+- Ship gate: playable → Human Review → text pass → QA evidence (`playwright-game-testing`).

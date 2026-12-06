@@ -260,3 +260,8 @@ Single-player works with just the Vercel front end; multiplayer needs PartyKit.
 - **playwright-game-testing** — the per-feature playtest loop (Step 4).
 - **task-prd-creator** — write the Feature PRD (GitHub issue) for a single feature/bug/enhancement.
 - **spec-first** — spec → plan → execute → verify for a non-trivial feature (3+ files / fuzzy reqs).
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. This workflow runs the pack's definition of done, not just "it builds": playable → Human Review (`human-game-craft`) → text pass (`game-humanizer`) → QA evidence.
+- Keep a compact project note (constraints, done, pending, next) so corrections never restart finished work.
+- Anything published or demoed (itch page, README, trailer script, patch notes) is player-facing text: run `game-humanizer`, then verify with `humanizer-score`.

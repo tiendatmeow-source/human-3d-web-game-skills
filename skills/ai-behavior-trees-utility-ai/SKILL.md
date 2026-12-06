@@ -5,6 +5,10 @@ description: >
   composites, decorators and response-curve scoring. Use when an enemy keeps chasing after losing
   sight, restarts its action every frame or flip-flops between choices. Not for FSMs, steering or
   pathfinding (`game-ai`) or Unreal BT, EQS and StateTree (`unreal-behavior-trees`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Behavior trees and Utility AI
@@ -182,3 +186,8 @@ Last verified: 2026-11-11.
   Massive Scale", GDC 2015 AI Summit (https://www.gdcvault.com/play/1021848); Unity package
   registry (https://packages.unity.com/com.unity.behavior); GitHub releases of
   limbonaut/limboai and bitbrain/beehave.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. Keep simulation and feedback separate (shake moves the camera, hit-stop scales time) so polish never corrupts the gameplay state.
+- Tunable values live in one config block; never bury magic numbers in systems code.
+- Player-facing strings from this skill (settings names, save-slot labels, status messages) must pass `game-humanizer`; config vocabulary must not leak to players.

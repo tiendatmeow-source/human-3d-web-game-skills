@@ -6,6 +6,10 @@ description: >
   corrupt after a crash or break after a patch. Not for Roblox DataStores (`roblox-datastores`),
   data assets (`godot-resources`, `unity-scriptableobjects`) or genre save screens (`rpg`,
   `visual-novel`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Save systems
@@ -235,3 +239,8 @@ Last verified: 2026-11-11.
   must be set before it works; Cross-Platform is the recommended OS setting for Auto-Cloud roots;
   Dynamic Cloud Sync can change files mid-session
   (https://partner.steamgames.com/doc/features/cloud).
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. Keep simulation and feedback separate (shake moves the camera, hit-stop scales time) so polish never corrupts the gameplay state.
+- Tunable values live in one config block; never bury magic numbers in systems code.
+- Player-facing strings from this skill (settings names, save-slot labels, status messages) must pass `game-humanizer`; config vocabulary must not leak to players.

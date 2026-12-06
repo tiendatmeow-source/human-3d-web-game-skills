@@ -6,6 +6,10 @@ description: >
   are missing or full of acne, or EffectComposer darkens the image. Not for renderer setup
   (`threejs-scene-setup`), model loading (`threejs-gltf-loading`) or custom shaders
   (`shader-programming`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # three.js materials and lighting
@@ -207,3 +211,8 @@ Last verified: 2026-11-11 against three r187 (npm `three@0.187.0`, published 202
 - Sources: [r187 release notes](https://github.com/mrdoob/three.js/releases/tag/r187),
   [Migration Guide 186→187](https://github.com/mrdoob/three.js/wiki/Migration-Guide#186--187),
   [r187 source](https://github.com/mrdoob/three.js/tree/r187/src).
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`; load this skill when the router names you. Stay on the project's pinned engine version (Three.js r186+ APIs: `outputColorSpace`, `three/addons`, `Timer`).
+- Code produced here obeys pack version discipline: one `setAnimationLoop`, delta-time motion, dispose on removal, pixelRatio capped at 2.
+- Any player-visible scene change must later survive the Human Review in `human-game-craft`; any string a player reads must pass `game-humanizer`.

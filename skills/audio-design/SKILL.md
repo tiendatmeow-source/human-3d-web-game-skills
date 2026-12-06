@@ -5,6 +5,10 @@ description: >
   music under dialogue, adaptive music and SFX variation, with Godot, Unity and FMOD/Wwise
   mappings. Use when mixing a game, making music react to combat, fixing repetitive footsteps or
   beat sync, or a mix that clips or pumps. Not for the Godot audio API (`godot-audio`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Audio design
@@ -210,3 +214,8 @@ Last verified: 2026-11-30.
   `AudioSettings.dspTime` with `AudioSource.PlayScheduled`.
 - ffmpeg `ebur128` filter with `peak=true` reports BS.1770 integrated loudness and true peak
   (https://ffmpeg.org/ffmpeg-filters.html#ebur128); tested with ffmpeg 6.1.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. This is a player-visible discipline: whatever it produces is judged by `human-game-craft`, not only by "it works".
+- Anti-tell rules apply (no uniform placement, no default materials, no flat lighting, no feature-checklist design); variation and intent beat volume.
+- Every player-facing string created here (UI labels, level names, hints) must pass `game-humanizer` before the task is done.

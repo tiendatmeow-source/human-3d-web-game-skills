@@ -5,6 +5,10 @@ description: >
   buffered presses and rebinding with conflict checks. Use for controller support or a rebind
   menu, or a drifting stick, WASD on AZERTY, or a dropped press. Not for coyote time
   (`platformer`) or Unity and Unreal input assets (`unity-input-system`, `unreal-enhanced-input`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Input systems
@@ -259,3 +263,8 @@ Last verified: 2026-11-11.
   `vendor_id` and `product_id` on Windows, Linux, macOS and iOS, and `steam_input_index` on
   desktop only (https://github.com/godotengine/godot/blob/4.7-stable/doc/classes/Input.xml).
 - The binding audit and action buffer above were run on Godot 4.7.2 headless.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. Keep simulation and feedback separate (shake moves the camera, hit-stop scales time) so polish never corrupts the gameplay state.
+- Tunable values live in one config block; never bury magic numbers in systems code.
+- Player-facing strings from this skill (settings names, save-slot labels, status messages) must pass `game-humanizer`; config vocabulary must not leak to players.

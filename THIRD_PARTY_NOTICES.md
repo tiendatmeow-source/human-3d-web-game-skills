@@ -4,6 +4,12 @@ This repository bundles skill files from open-source projects. Original licenses
 apply to the bundled portions. Modifications are noted below (mainly folder/`name`
 renames to avoid collisions, and curation).
 
+**v2.0.0 blanket modification note:** every bundled skill received normalized
+metadata (a `license` field per its upstream license, `metadata.pack/version`
+where absent) and an appended `## Pack integration` section linking it to the
+router and human layer. Two `threejs-*` descriptions gained an explicit
+"Use when…" trigger sentence. Upstream skill instructions are otherwise unaltered.
+
 | Upstream project | License | Bundled skills (folder names in this repo) | Modifications |
 | --- | --- | --- | --- |
 | [cloudai-x/threejs-skills](https://github.com/cloudai-x/threejs-skills) | MIT | `threejs-fundamentals`, `threejs-geometry`, `threejs-materials`, `threejs-lighting`, `threejs-textures`, `threejs-animation`, `threejs-loaders`, `threejs-shaders`, `threejs-postprocessing`, `threejs-interaction`, `threejs-performance`, `threejs-react-three-fiber`, `threejs-asset-pipeline` | Copied as-is |

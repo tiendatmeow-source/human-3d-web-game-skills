@@ -5,6 +5,10 @@ description: >
   lines, choices, conditions, variables and localization IDs. Use for NPC conversations, dialogue
   trees, barks, .ink or .yarn files, or dialogue that dead-ends. Not for visual-novel backlog and
   skip (`visual-novel`), quests (`rpg`) or text box widgets (`godot-ui-control`, `game-ui-ux`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Dialogue systems
@@ -217,3 +221,8 @@ Last verified: 2026-11-30.
   (https://yarnspinner.dev, https://yarnspinner.dev/docs/changelog/godot-gdscript/,
   https://github.com/YarnSpinnerTool/YarnSpinner-Godot-GDScript,
   https://github.com/YarnSpinnerTool/YarnSpinner-Godot).
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. Keep simulation and feedback separate (shake moves the camera, hit-stop scales time) so polish never corrupts the gameplay state.
+- Tunable values live in one config block; never bury magic numbers in systems code.
+- Player-facing strings from this skill (settings names, save-slot labels, status messages) must pass `game-humanizer`; config vocabulary must not leak to players.

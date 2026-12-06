@@ -5,6 +5,10 @@ description: >
   notes, kept true to the code by a link and status checker. Use for "draft a GDD", "spec out this
   mechanic", or updating docs after a playtest or code change. Not for building a game when no
   docs were asked for (`prototype-fast`, `game-jam`), READMEs or level layouts (`level-design`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Game docs
@@ -89,3 +93,8 @@ Write more only when the user asks for it. A plan for code that doesn't exist ye
 - `$prototype-fast`: finding out whether a mechanic is fun; write its feature note once it is kept.
 - `$game-jam`: scoping under a deadline. Jam docs are the GDD page and nothing else.
 - `$level-design`: layouts, pacing and encounters for individual levels.
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. This workflow runs the pack's definition of done, not just "it builds": playable → Human Review (`human-game-craft`) → text pass (`game-humanizer`) → QA evidence.
+- Keep a compact project note (constraints, done, pending, next) so corrections never restart finished work.
+- Anything published or demoed (itch page, README, trailer script, patch notes) is player-facing text: run `game-humanizer`, then verify with `humanizer-score`.

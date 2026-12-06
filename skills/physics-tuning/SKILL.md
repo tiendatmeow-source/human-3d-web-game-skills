@@ -6,6 +6,10 @@ description: >
   fast objects pass through walls or physics feels floaty or wrong. Not for engine physics APIs
   (`godot-physics`, `unity-physics`, `roblox-physics`, `phaser-arcade-physics`) or jump feel
   (`platformer`).
+license: Apache-2.0
+metadata:
+  pack: human-3d-web-game-skills
+  version: "2.0.0"
 ---
 
 # Physics tuning
@@ -232,3 +236,8 @@ Last verified: 2026-11-11.
 - Unity 6.3: interpolation takes control of the transform and needs `Physics.SyncTransforms`
   after a direct write
   (https://docs.unity.com/en-us/engine/6000.3/script-reference/unityengine/rigidbody/interpolation).
+
+## Pack integration (human-3d-web-game-skills v2)
+- Entry point is `game-router`. Keep simulation and feedback separate (shake moves the camera, hit-stop scales time) so polish never corrupts the gameplay state.
+- Tunable values live in one config block; never bury magic numbers in systems code.
+- Player-facing strings from this skill (settings names, save-slot labels, status messages) must pass `game-humanizer`; config vocabulary must not leak to players.
