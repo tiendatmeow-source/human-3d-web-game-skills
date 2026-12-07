@@ -88,3 +88,13 @@ Peak: remaining gaps (honest): audio 6 (needs real music), code health 7
   `game-detail-density` for the investment ladder).
 - No scorecard is final until `adversarial-review` returns SHIP — a "peak"
   that a griefer can break in ten minutes is not a peak.
+
+### Apex tier (v6) — bars and floors
+- The scorecard now scores against the CHOSEN STYLE BAR
+  (`art-style-mastery`): realistic-bar games cannot peak below the realistic
+  checklist; stylized games are scored on family consistency. "Looks fine"
+  is scored against a bar, not against nothing.
+- Screen coverage (`complete-screen-set`) and UI quality (`premium-ui-craft`)
+  are scorecard dimensions — a peak game has its rooms, not just its arena.
+- The One-Hour Floor applies before the first scorecard is even taken: peak
+  hunting starts after the floor, never instead of it.

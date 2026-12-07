@@ -86,3 +86,18 @@ Runs on top of `zero-guesswork` (the gates), `iterate-to-peak` (the loop),
 `adversarial-review` (the red team), and `build-research` (the sources). This
 skill decides trade-offs; the others execute them. When in doubt: the artifact
 is judged in six months, the deadline is forgotten in six days.
+
+### One-Hour Floor (v6) — minimum effort is a rule, not a vibe
+- **A game build runs AT LEAST one hour of active production work.** Under
+  the floor, "done" is a defect by definition — regardless of how good the
+  result looks. The hour is spent visibly: ≥3 full verify cycles (run →
+  screenshot → read → fix), ≥2 detail/polish passes (`game-detail-density`),
+  1 `adversarial-review` run, and reading every screenshot at both viewports.
+- **The report lists the timeline** (cycles, passes, review) as evidence the
+  floor was honored. A sub-hour claim without a timeline is rejected by the
+  gate itself.
+- **No half-done, no pass-through** ("làm qua"): if the floor cannot be met
+  because the task is tiny, say so and spend the surplus on polish and
+  adversarial depth — never on early victory.
+- The floor is a MINIMUM, not a target: `iterate-to-peak` ceiling/plateau
+  rules decide when work actually stops.

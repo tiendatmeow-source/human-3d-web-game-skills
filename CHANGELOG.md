@@ -1,5 +1,61 @@
 # Changelog — human-3d-web-game-skills
 
+## 6.0.0 — 2026-12-06 ("Ultimate Edition — ask, bar, floor, catch")
+
+The user-command edition #2: mandatory intake before building, defined
+realistic/stylized quality bars, a one-hour minimum effort floor, a 54-trap
+AI-mistake taxonomy, premium UI/UX craft, complete screen sets, and a 225-
+entry plugin library. Adds 6 skills → 92 skills; upgrades 4 core skills.
+
+### NEW — `game-intake` (hard gate before any code)
+Questionnaire: device (PC vs mobile — mobile hard-wires full touch HUD + auto
+fullscreen landscape + rotate hint + safe areas), art style (realistic vs
+stylized → quality bar), genre/loop, theme, screens, controls, audio,
+difficulty/session, success bar. Contract recorded in the project note;
+already-answered briefs are confirmed, never re-asked.
+
+### NEW — `art-style-mastery` (graphics bars, not vibes)
+Shared floor for every style + Bar A realistic (PBR, IBL/3-point, ACES,
+subtle post, secondary motion, detail layers 1–4) and Bar B stylized
+families (cel, painterly, low-poly clean, neon, retro) with render-recipe
+routing per family and automatic-fail traps (plastic look, floating objects,
+mixed families, palette creep). Verified line-by-line against screenshots.
+
+### NEW — `premium-ui-craft` + `complete-screen-set` (UI/UX and screens)
+- `premium-ui-craft`: 8px grid, type scale, one-focal hierarchy, motion
+  language (150–400ms, directional transitions, idle life), 6 button states,
+  designed bars/HUD feedback, contrast ≥4.5:1, anti-cheap checklist.
+- `complete-screen-set`: mandatory 8-screen inventory (loading/title/how-to/
+  settings/HUD/pause/game-over-victory/credits) + state-machine rules,
+  back-behavior everywhere, real pause, clean restart reset, settings
+  persistence with corrupt-data fallback.
+
+### NEW — `ai-mistake-traps` (catch more AI bugs)
+54-trap catalog across 10 classes (state, input, timers, memory, audio,
+mobile, saves, balance, WebGL, UX) — each with DETECTION method and FIX.
+Aims every verify cycle; state-snapshot diffs, listener/timer probes, NaN
+scans; new war stories always append (trap #54 open).
+
+### NEW — `game-plugin-library` (225 plug-and-play recipes)
+Five shelves × 45 named plugins with exact parameters: UI/HUD components,
+VFX & shader patterns, audio & camera effects, systems & math utilities,
+mechanics & game-feel snippets. Entry format with ⚠ foot-guns; recognizable
+naming; combining rules (2–4 plugins per verb, medium > extreme).
+
+### UPGRADED (v6 addenda)
+- `quality-first` — **One-Hour Floor**: minimum 1 hour active production
+  (≥3 verify cycles, ≥2 detail passes, 1 adversarial review, all screenshots
+  read); sub-hour "done" is a defect; reports carry the timeline. No
+  half-done, no pass-through.
+- `game-router` — Intake gate before routing; device/style hard-wiring;
+  new routes (ui-craft, screen-set, traps on every verify cycle, plugin
+  library default); One-Hour Floor in done.
+- `iterate-to-peak` — scorecard scored against the chosen style bar; screen
+  coverage and UI quality are dimensions; floor precedes peak hunting.
+- `zero-guesswork` — verify cycles run the trap taxonomy as checklist;
+  instruments (snapshot diff, probes, NaN scan, garbage-load storage test);
+  catalog grows every war story.
+
 ## 5.0.0 — 2026-12-06 ("Apex Edition — quality is the only deadline")
 
 The user-command edition: unlimited-time quality doctrine, research-enabled

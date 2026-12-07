@@ -149,3 +149,18 @@ never restarts finished work.
 - **Sixth done-step — Ship gate:** `adversarial-review` verdict must read
   SHIP (zero open P0/P1) before any deliverable is called done. Its report
   lines join the five done-steps in the task report.
+
+### Intake gate (v6) — ask first, route second
+- **Before ANY planning or code**, `game-intake` runs its questionnaire and
+  records the Contract in the project note. Two answers hard-wire the build:
+  **device** (mobile ⇒ complete touch HUD + auto fullscreen landscape +
+  rotate-hint + safe areas — enforced at every verify) and **art style**
+  (realistic vs stylized ⇒ the quality bar from `art-style-mastery`; nothing
+  ships below it).
+- Routing table extensions: `premium-ui-craft` on any menu/HUD work;
+  `complete-screen-set` on every full game (the 8-screen inventory is
+  mandatory unless the user trims it); `ai-mistake-traps` on EVERY verify
+  cycle (it aims the bug hunt); `game-plugin-library` as the default
+  how-to before improvising any standard feature.
+- **The One-Hour Floor** (see `quality-first`) is part of done: reports carry
+  the work timeline; sub-hour "done" is rejected.

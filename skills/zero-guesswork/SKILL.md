@@ -135,3 +135,12 @@ Rigor: deferred details: <none | list with reasons>
   run `verify_game.mjs` against the built file and read ITS screenshots.
 - **Quality over speed** (`quality-first`): if the loop is slow, wait. Time
   pressure is never grounds to skip a pillar.
+
+### v6 — aim the loop with the trap taxonomy
+- Every verify cycle runs the touched classes of `ai-mistake-traps`'s catalog
+  (`references/trap-catalog.md`, 50+ traps) as a checklist — the catalog is
+  what turns "look for bugs" into "find the bugs AI habitually makes".
+- Instruments per cycle: state snapshot diff after restart, listener/timer
+  probes, NaN scan, resize/orientation greets, storage-garbage load test.
+- New bugs found in the wild are RECORDED in the catalog (trap #54 is always
+  open) — the pack's shared memory grows every war story.
