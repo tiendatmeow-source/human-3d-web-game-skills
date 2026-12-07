@@ -1,0 +1,36 @@
+# universe seed — QA and release micro-skills (35)
+screenshot-checkpoints|Screenshot checkpoints|qa|Boot first-frame mid-combat game-over both viewports; read every one.|points=4|visual QA
+read-before-trust|Read screenshots rule|qa|Logs lie by omission; screenshots show the truth of rendering.|always=true|visual QA
+canvas-nonblank-check|Non-blank check|qa|pngBytes over 20KB and uniqueByteValues over 200 signal a rendered frame.|heuristic=2|canvas QA
+console-zero-errors|Console discipline|qa|Zero errors and zero page errors are release gates; warnings triaged documented or fixed.|gate=0|QA loops
+gamestate-hook|State hooks|qa|window.__gameState returns state wave score health ammo positions fps drawCalls read-only.|hook=true|instrumentation
+gamedebug-surface|Debug surface|qa|window.__gameDebug exposes test mutators only; documented as test-only.|testonly=true|instrumentation
+real-input-driving|Real input tests|qa|Playwright clicks keys taps prove wiring; DOM reads prove nothing.|input=real|E2E
+restart-snapshot-diff|Restart diffs|qa|Snapshot state at boot and after restart plus 3 seconds; any diff is trap one.|diff=true|state QA
+listener-probe|Listener probes|qa|Count active listeners and timers across three restarts; growth is a leak.|count=true|leak QA
+nan-scan|NaN scans|qa|Assert isFinite on all state fields after each grief scenario.|always=true|robustness
+storage-garbage-load|Corrupt save test|qa|Write garbage to save keys and reload; graceful fallback required.|garbage=true|robustness
+resize-grief|Resize testing|qa|Resize mid-run through 5 sizes; HUD must reflow and renderer resize.|sizes=5|mobile QA
+orientation-grief|Orientation testing|qa|Rotate mid-game; rotate hint must appear and canvas resize correctly.|rotate=true|mobile QA
+spam-input-grief|Input spam|qa|Hold all buttons mash restart spam start; game survives its own inputs.|survive=true|robustness
+battery-pull-scenario|Tab-kill scenarios|qa|Simulate tab-sleep 5 minutes and context loss; recovery paths verified.|sleep=5min|robustness
+viewport-matrix|Viewport matrix|qa|1280x800 desktop 844x390 landscape 390x844 portrait minimum for every release.|min=3|coverage
+visual-regression|Visual regression|qa|Baseline screenshots compared per release; threshold 5 percent pixel diff flags review.|threshold=0.05|regression
+perf-grief-loop|Perf stress|qa|Spawn max entities and spam effects while logging drawCalls and frame time.|max=true|perf QA
+economy-minmax-test|Economy grief|qa|Speedrunner pass: exploit every reward loop before players do.|first=true|balance QA
+accessibility-sweep|A11y sweep|qa|Keyboard-only run contrast checks reduced-motion pass subtitles verified.|sweep=true|accessibility
+copy-proofread|Copy proofread|qa|Full text export proofread once: typos register breaks AI tells via tell_scan.|export=true|text QA
+localization-pseudo|Pseudo-localization|qa|30 percent longer pseudo strings expose overflow before real translation.|+30%|i18n
+save-compatibility|Save compat|qa|Load version N saves in version N plus 1 build; migrations tested both directions.|both=true|persistence
+error-message-review|Error paths|qa|Force every failure mode: network audio WebGL storage; each shows human fallback.|all=modes|robustness
+gameplay-video-review|Video review|qa|Record 60-second playthrough and watch it once; motion bugs hide in stills.|t=60s|visual QA
+one-button-test|One-button test|qa|Isolate one verb and polish until satisfying alone; foundation before systems.|verb=1|feel QA
+device-real-test|Real devices|qa|One real phone session minimum before mobile ship; emulation misses touch truths.|min=1|mobile QA
+first-3-seconds|First 3 seconds|qa|Composition rule check at spawn: landmark depth layers readable immediately.|check=true|composition
+tutorial-virgin-test|Virgin test|qa|Watch a first-timer play the tutorial; every confusion is a design bug.|watch=true|UX QA
+load-time-measure|Load measurement|qa|Measure time to first input acceptance on throttled 4G profile.|profile=4G|loading
+memory-trend|Memory trends|qa|Used heap and GPU memory over 10 restarts must flatline; growth is a leak.|flat=true|leak QA
+report-evidence-format|Report format|qa|Reports list evidence paths: report.json screenshots scripts; claims without evidence cut.|paths=true|workflow
+deferred-items-honest|Deferred honesty|qa|All deferred items declared with reasons and impact; silent gaps are defects.|declare=true|workflow
+release-checklist-run|Release checklist|qa|Single-file grep gates prod verify file- smoke size report all ticked before ship.|all=ticked|release
+post-release-watch|Post-release|qa|Watch console reports and first-session metrics for 48 hours after release.|t=48h|release

@@ -1,0 +1,26 @@
+# universe seed — accessibility micro-skills (25)
+remap-everything|Full remapping|access|Every action remappable with conflict detection; defaults are suggestions not laws.|full=true|controls
+sensitivity-ranges|Sensitivity ranges|access|Look sensitivity 0.25-3.0 with separate stick and mouse curves.|range=0.25-3|controls
+toggle-vs-hold|Toggle options|access|Aim sprint crouch offer hold and toggle variants; hand comfort varies.|both=true|controls
+reduce-shake-setting|Reduce shake|access|Shake scale 0-100 percent default 70; motion sensitivity is real.|default=70|comfort
+reduce-flashing|Reduce flashing|access|Replace strobes with static tints under the setting; photosensitivity safety.|replace=true|safety
+reduce-camera-motion|Reduce camera motion|access|Cut bob sway and parallax under one comfort toggle.|cut=true|comfort
+subtitles-always|Subtitles default on|access|Subtitles on by default with size color speaker-label options.|on=true|auditory
+visual-cue-for-audio|Visual audio cues|access|Important audio events get visual indicators: footsteps enemy calls alarms.|indicator=true|auditory
+colorblind-palettes|Colorblind safety|access|Never encode meaning by hue alone; add shape or pattern redundancy.|redundant=true|vision
+contrast-4-5|Contrast 4.5|access|Body text 4.5:1 minimum against surfaces; measured not eyeballed.|ratio=4.5|vision
+text-size-options|Text size|access|UI text scale 100-150 percent option; layouts must survive scaling.|scale=1.5|vision
+focus-visible-complete|Focus coverage|access|Every interactive element reachable and visible by keyboard focus.|all=true|keyboard
+skip-to-game|Skip to game|access|Title screen Enter starts immediately; no menu maze for returning players.|instant=true|navigation
+pause-anywhere|Pause accessibility|access|Pause available in every real-time state including cutscenes.|every=true|UX
+difficulty-sliders|Difficulty sliders|access|Damage dealt taken and speed sliders 50-200 percent; challenge is preference.|range=0.5-2|difficulty
+assist-aim|Aim assist options|access|Magnetism 0-100 percent adjustable; controller and touch benefit.|adjust=true|controls
+auto-fire-option|Auto-fire|access|Hold-to-fire becomes toggle-fire option; motor accessibility matters.|toggle=true|motor
+one-hand-layouts|One-hand layouts|access|Alternative control layouts for one-handed play where feasible.|alt=true|motor
+reading-time-sliders|Reading time|access|Auto-advance speed slider and manual advance always available.|manual=true|cognitive
+tutorial-replay|Tutorial replay|access|How-to screen replayable from pause; teaching is not one-shot.|replay=true|cognitive
+clutter-reduce|Reduce clutter|access|Option to hide damage numbers and nonessential particles; clarity varies.|hide=optional|cognitive
+screen-reader-labels|Screen reader labels|access|Menus carry aria-labels and live regions for state changes.|aria=true|vision
+input-display-mode|Input display|access|On-screen control hints refresh per device automatically; mixed hints confuse.|auto=true|UX
+comfort-vignette|Comfort vignette|access|Optional tunnel vignette during fast motion for motion-sensitive players.|optional=true|comfort
+session-reminders|Session breaks|access|Gentle break reminders every 60 minutes with a skip option; care not nagging.|t=60min|wellbeing

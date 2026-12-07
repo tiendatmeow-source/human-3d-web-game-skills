@@ -1,0 +1,67 @@
+# universe seed — math and physics micro-skills (70)
+mulberry32-seed|Seeded RNG|math|mulberry32 gives reproducible randomness from a seed; generation and QA depend on it.|seed=u32|procedural generation
+rng-range-helpers|RNG helpers|math|range int pick chance shuffle on one seeded stream; consistent streams simplify debugging.|stream=1|randomness
+weighted-pick-cumsum|Weighted picks|math|Cumulative weight array plus binary search for loot and spawn tables.|binary=true|loot tables
+gaussian-approx|Gaussian noise|math|Sum of 3 uniforms approximates normal distribution for natural scatter.|sum=3|scatter
+poisson-timing|Poisson timing|math|Exponential inter-arrival times give natural random event scheduling.|exp=true|ambience timing
+lerp-never-linear|Lerp caveats|math|Per-frame lerp is framerate dependent; use 1-exp(-k*dt) smoothing instead.|k=rate|smoothing
+exp-smoothing|Exponential smoothing|math|x += (target-x)*(1-exp(-k*dt)) is THE dt-stable smoothing primitive.|k=6|camera HUD
+spring-damper|Spring damper|math|v += (target-x)*stiff*dt; v *= exp(-damp*dt); x += v*dt for reactive motion.|stiff=150|animation
+ease-out-cubic|Ease out cubic|math|1-(1-t)^3 is the workhorse ease for UI and motion.|t=0..1|easing
+ease-out-back|Ease out back|math|1+2.7(t-1)^3+1.7(t-1)^2 for pops with overshoot.|over=0.1|easing
+ease-in-out-quad|Ease in out quad|math|t<0.5 ? 2t^2 : 1-(-2t+2)^2/2 for symmetric moves like doors.|sym=true|easing
+bezier-cubic|Cubic bezier|math|De Casteljau evaluation for arcs paths and camera rails.|ctrl=4|paths
+catmull-rom|Catmull-Rom splines|math|Smooth curves through control points; reparameterize by arc length for constant speed.|arcLen=true|paths
+noise-perlin|Perlin noise|math|Gradient noise with seeded permutation for terrain jitter and shake; 2-3 octaves typical.|octaves=2|noise
+fbm-composite|Fractal noise|math|fbm sums octaves with amplitude halving per octave; 3-4 octaves for terrain.|octaves=3|terrain
+remap-clamp|Remap with clamp|math|(v-inMin)/(inMax-inMin)*(outMax-outMin)+outMin then clamp; the safe remap.|clamp=true|utility
+angle-lerp-short|Angle lerp|math|Lerp angles through the shortest wrap: atan2(sin(d), cos(d)).|wrap=true|rotation
+quaternion-slerp|Quaternion slerp|math|slerp for rotations; never lerp Euler angles on visible motion.|slerp=true|rotation
+clamp-mag|Vector clamp magnitude|math|Scale vector to max length when longer; velocity and steering limits use it.|max=v|vectors
+normalize-guard|Normalize guard|math|Zero-length normalize produces NaN; guard with epsilon 1e-6.|eps=1e-6|vectors
+fixed-timestep|Fixed timestep|math|Accumulator loop with step 1/60 decouples physics from framerate.|step=1/60|simulation
+dt-clamp-tab|Dt clamp|math|dt clamped to 0.05 max prevents tab-sleep teleporting.|max=0.05|robustness
+aabb-sweep|Swept AABB|math|Swept tests prevent fast projectiles tunneling through thin walls.|sweep=true|collision
+capsule-resolution|Capsule collision|math|Player capsules resolve against boxes with depenetration vectors.|radius=0.42|character controllers
+sphere-cast-look|Sphere casts|math|Thicker raycasts for gameplay queries hit reliably near edges.|radius=0.2|queries
+spatial-hash|Spatial hashing|math|Uniform grid with cell size 2x query radius for neighbor lookups O(1).|cell=2r|broadphase
+quadtree-insert|Quadtree|math|Hierarchical spatial partition for sparse large maps; rebuild every N frames.|rebuild=30|broadphase
+bvh-static|Static BVH|math|Build BVH once for static geometry raycasts; 10-100x faster than mesh lists.|build=once|raycasting
+grid-astar|A-star|math|Binary heap A-star on grids with heuristic Manhattan for 4-dir Octile for 8-dir.|heap=true|pathfinding
+flow-field|Flow fields|math|BFS field from goal serves hundreds of agents cheaply.|agents=100+|crowds
+steering-seek|Seek steering|math|steer = normalize(target-pos)*maxSpeed - vel clamped to maxForce.|clamp=force|AI movement
+separation-force|Separation|math|Repulsion proportional to 1/d^2 from neighbors via spatial hash.|invSq=true|crowds
+flocking-trio|Flocking|math|Separation cohesion alignment with weights 2/1/1; separation dominates always.|weights=2/1/1|crowds
+verlet-points|Verlet integration|math|Position from position minus previous position plus gravity; unconditionally stable.|stable=true|physics
+constraint-iterations|Constraint iterations|math|Distance constraints iterate 2-4 times per frame for ropes and cloth.|iters=3|physics
+ragdoll-constraints|Ragdoll constraints|math|Bone-length constraints plus joint angle cones keep ragdolls readable.|cones=true|physics
+projectile-ballistic|Ballistic math|math|Position = p0 + v*t + 0.5*g*t^2; solve t for ground hit analytically.|analytic=true|projectiles
+lead-target|Target leading|math|Aim at target position plus velocity times time-of-flight; iterate twice for accuracy.|iter=2|AI aiming
+scatter-cone|Scatter cones|math|Random direction in cone by lerping forward with random point on cap disk.|angle=spread|shooting
+recoil-pattern|Recoil patterns|math|Fixed per-weapon kick arrays with decay after 0.35s idle; memorizable skill curves.|decay=0.35s|shooting
+spread-recovery|Spread recovery|math|Spread grows with fire rate and movement and recovers via exp smoothing.|exp=true|shooting
+damage-falloff|Damage falloff|math|Linear falloff from full at 10m to 60 percent at 30m; shotgun semantics.|range=10-30m|balancing
+armor-formula|Armor math|math|damage * 100/(100+armor) keeps diminishing returns readable.|formula=standard|balancing
+crit-variance|Crit variance|math|Crits multiply 1.8-2.2x; variance below 1.5 invisible above 3 frustrating.|mult=2|balancing
+dps-target-curve|DPS targets|math|Time-to-kill 1.5-3s on standard enemies; longer slogs shorter removes tension.|ttk=2s|balancing
+economy-spreadsheet|Economy modeling|math|Model faucets sinks and prices in a table before coding; tune numbers not guesses.|table=first|economies
+xp-rate-check|XP rate check|math|Divide every XP threshold by XP-per-hour; verify TTL lands on targets.|check=always|leveling
+drop-expected-value|Drop EV|math|Expected value per kill = sum(weight*value)/sum(weights); balance by EV not vibes.|EV=math|loot
+pity-math|Pity math|math|Guarantee within N trials: cumulative probability 1-(1-p)^N guides N choice.|formula=cumulative|loot
+cooldown-timestamp|Cooldown checks|math|Store readyAt timestamps; comparisons beat decrementing timers under pause.|timestamp=true|abilities
+charge-curve|Charge curves|math|Charge power follows easeInQuad for perceived acceleration of force.|ease=inQuad|charged actions
+stamina-regen|Stamina math|math|Drain 20/s sprint regen 12/s after 1s idle; net-positive regen prevents lockout.|delay=1s|stamina
+health-percentage-display|Percent health|math|Display exact numbers for strategy games percentages for action games; decide per genre.|decide=genre|HUD math
+camera-shake-trauma|Trauma shake|math|Offset = noise * trauma^2 with trauma decaying 1.6/s; squared keeps small events small.|decay=1.6|camera
+fov-speed-mapping|FOV by speed|math|FOV base 70 plus 8 at max speed lerped with exp smoothing k=3.|k=3|camera
+look-sensitivity-curve|Look curves|math|Expo curve 1.2 on stick look; linear for mouse.|expo=1.2|controls
+deadzone-standard|Deadzones|math|Stick deadzone 0.15 radial; below reads drift above reads unresponsive.|radial=0.15|controls
+input-vector-clamp|Move vector clamp|math|Clamp diagonal movement vectors to magnitude 1 or diagonals run faster.|clamp=1|movement
+terminal-velocity|Terminal velocity|math|Clamp fall speed at 55 m/s with air drag; unbounded falls break physics.|cap=55|physics
+buoyancy-lite|Buoyancy|math|Submerged volume fraction drives upward force proportional to displaced depth.|fraction=true|water
+wind-force-fields|Wind fields|math|Vector fields with noise over time push particles cloth and debris coherently.|noise=true|weather
+grid-snap-transforms|Grid snapping|math|Snap placement to 0.25m grid with hold-to-free modifier; precise building UX.|grid=0.25|building
+random-unit-vector|Random unit vector|math|Sample sphere by z uniform and theta uniform; naive xyz sampling clusters at corners.|sphere=true|randomness
+discrepancy-scatter|Low-discrepancy scatter|math|Halton sequence scatters more evenly than white noise for props.|halton=true|scatter
+perlin-ridge|Ridged noise|math|1-abs(noise) creates ridges for mountain ranges and cracks.|ridge=true|terrain
+worley-cells|Worley noise|math|Cellular noise for cobblestones scales and cracked mud patterns.|cellular=true|texturing

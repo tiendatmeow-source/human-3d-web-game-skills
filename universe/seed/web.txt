@@ -1,0 +1,51 @@
+# universe seed — web platform micro-skills (50)
+three-version-check|three.js version check|web|Read installed three version before coding; APIs rename between releases silently.|check=node_modules|three.js
+three-module-split|Module split awareness|web|three r167+ splits three.core.js; copy all build files or bundle with esbuild.|all=files|three.js setup
+importmap-dev|Import maps|web|Import maps serve clean module paths in dev; esbuild removes them in production builds.|dev=true|module setup
+esbuild-iife|IIFE bundles|web|esbuild --format=iife runs from file:// where module CORS kills type=module builds.|format=iife|bundling
+file-protocol-test|file:// smoke test|web|Open built HTML directly; CORS-free operation is the single-file promise.|test=file://|single-file builds
+resize-observer|Resize handling|web|ResizeObserver on the canvas container beats window resize for layout truth.|observer=true|responsive
+pixel-ratio-cap|Pixel ratio cap|web|renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); uncapped melts mobile GPUs.|cap=2|mobile web
+webgl-context-loss|Context loss|web|Listen for webglcontextlost and restore or degrade honestly; silent black canvas is a bug.|listen=true|robustness
+visibility-dt-reset|Tab sleep|web|Reset clock on visibilitychange; rAF pauses then dt spikes on return.|reset=true|robustness
+pointer-lock-fallback|Pointer lock fallback|web|Pointer lock fails headless and some browsers; click-to-aim fallback keeps desktop playable.|fallback=true|input
+touch-action-none|Touch action|web|touch-action none on game surfaces; page scroll stealing gestures is a mobile bug.|none=true|mobile input
+safe-area-env|Safe area env|web|env(safe-area-inset-*) padding on HUD; notches hide controls otherwise.|env=true|mobile
+fullscreen-gesture|Fullscreen gesture|web|requestFullscreen only inside user gesture handlers; programmatic calls silently fail.|gesture=true|mobile
+orientation-lock-trycatch|Orientation lock|web|screen.orientation.lock throws on iOS and desktop; wrap and fall back to rotate hints.|trycatch=true|mobile
+audio-context-resume|AudioContext resume|web|Resume on first gesture; browsers suspend until interaction, iOS especially.|gesture=true|web audio
+workers-for-ai|AI in workers|web|Pathfinding and generation in Web Workers with transferable buffers; main thread stays 60fps.|transfer=true|performance
+offscreen-canvas|Offscreen canvas|web|OffscreenCanvas renders in workers where supported; fallback to main thread gracefully.|worker=true|performance
+local-storage-safe|Storage safety|web|All localStorage access in try/catch; Safari private mode throws on write.|trycatch=true|persistence
+indexeddb-assets|Asset caching|web|Cache big assets in IndexedDB with version keys; repeat loads become instant.|versioned=true|caching
+service-worker-cache|Service worker|web|Cache-first for static game assets with network fallback; offline play is a feature.|offline=true|caching
+gamepad-api|Gamepad polling|web|Poll navigator.getGamepads per frame with deadzone 0.15; gamepad events are unreliable.|poll=true|input
+keyboard-code|Keyboard codes|web|Use e.code not e.key for gameplay bindings; layouts break e.key semantics.|code=true|input
+prevent-context-menu|Context menu|web|preventDefault on contextmenu over the game canvas; right-click is a game input.|prevent=true|input
+wheel-prevent|Wheel capture|web|preventDefault on wheel over canvas with passive false; page zoom breaks immersion.|passive=false|input
+visibility-audio-duck|Tab background audio|web|Pause or duck audio on visibilitychange hidden; background tabs should not blast.|duck=true|politeness
+focus-restore|Focus management|web|Return focus to the game container after modal closes; keyboard users need it.|restore=true|accessibility
+aria-game-ui|ARIA on game UI|web|Menus and buttons carry aria-labels; canvas gets role=img with description.|aria=true|accessibility
+reduced-motion-match|Reduced motion|web|matchMedia prefers-reduced-motion gates shake flashes and parallax.|gate=true|accessibility
+color-scheme-meta|Color scheme|web|meta color-scheme dark matches game UI to browser chrome.|dark=true|polish
+og-meta-tags|Share metadata|web|OpenGraph tags and a 1200x630 cover image for link shares; first impressions are thumbnails.|og=true|distribution
+mobile-vibrate|Vibration API|web|navigator.vibrate patterns 40/120ms for light/heavy hits where supported; silent elsewhere.|pattern=true|haptics
+screen-wake-lock|Wake lock|web|Wake Lock API keeps screens on during play sessions where supported.|wake=true|mobile
+web-share-api|Share API|web|navigator.share for score sharing on mobile with clipboard fallback.|fallback=true|social
+url-params-config|URL config|web|?seed= & ?quality= & ?v= config from URL; QA reproduces exact builds via links.|params=3|QA
+csp-inline-scripts|CSP for inline|web|Single-file builds need script-src unsafe-inline or hashes; document the policy.|policy=docs|security
+no-eval-discipline|No eval|web|Never eval or Function-constructor game code; CSP and security reviews fail on them.|never=true|security
+subresource-integrity|SRI for CDNs|web|integrity attributes on any CDN script; supply chain is real.|integrity=true|security
+console-silence-prod|Production console|web|Production builds keep console.error and warn, drop debug logs; signal preserved.|keep=warn|release
+error-boundary-global|Global error hook|web|window.onerror and unhandledrejection log to the QA panel; silent failures die here.|hook=true|robustness
+memory-info-probe|Memory probes|web|performance.memory usedBytes trend across restarts detects leaks in Chromium.|trend=true|QA
+renderer-info-audit|Renderer audit|web|renderer.info.render.calls and triangles logged per scene in dev builds.|log=true|performance
+texture-lazy-load|Lazy textures|web|Load hero textures first and background on idle callback; first paint beats completeness.|priority=hero|loading
+draco-meshopt|Compressed geometry|web|Draco or meshopt compression on glTF cuts transfer 5-10x; decode in worker.|ratio=10|assets
+basis-textures|Basis textures|web|KTX2/Basis transcodes GPU-side; 4-8x smaller than PNG for GPU upload.|ratio=6|assets
+progress-events|Load progress|web|xhr progress events drive honest loading bars; never fake progress.|real=true|loading
+retry-failed-assets|Asset retry|web|Retry failed fetches twice with backoff then show a manual retry button; flaky networks are normal.|retry=2|robustness
+webgl-fallback-message|No-WebGL message|web|Detect WebGL failure and show a styled unsupported message; black canvas is user-hostile.|styled=true|robustness
+low-memory-detection|Low memory devices|web|navigator.deviceMemory under 4 triggers quality tier reduction automatically.|tier=low|mobile
+battery-saver-mode|Battery saver|web|Cap 30fps and reduce pixel ratio on battery-saver hints; respect the user battery.|cap=30|mobile
+cross-browser-test-matrix|Browser matrix|web|Test Chrome Firefox Safari iOS Safari; iOS Safari is the usual breaker.|matrix=4|QA

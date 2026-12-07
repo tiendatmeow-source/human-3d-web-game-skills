@@ -1,0 +1,26 @@
+# universe seed — tools and workflow micro-skills (25)
+git-commit-hygiene|Commit hygiene|tools|Commits state what and why; generated files in one commit features in another.|split=true|workflow
+changelog-discipline|Changelog|tools|Every release writes a changelog with evidence links; memory fades files persist.|every=true|workflow
+project-memory-note|Project notes|tools|GAME-NOTE.md holds contract state and next actions; sessions never restart finished work.|file=note|workflow
+evidence-or-silence|Evidence rule|tools|Claims about artifacts cite logs screenshots or reports; no evidence no claim.|always=true|workflow
+script-the-gates|Script gates|tools|Mechanical checks are scripts not intentions: validators grep counts report totals.|scripts=true|workflow
+validate-before-push|Validate before push|tools|Pack validators run before every push; broken packs corrupt future builds.|always=true|release
+seeded-repro|Reproducible builds|tools|Seeds for generation URL params for QA; reproducibility is debuggability.|seed=true|QA
+todo-triage|TODO triage|tools|Every TODO carries owner reason and risk; naked TODOs are debt laundering.|annotated=true|workflow
+debug-hud-toggle|Debug HUD|tools|F3 debug overlay: fps drawCalls positions states; dev-only flag.|key=F3|debugging
+console-assert-style|Assertions|tools|Dev asserts on invariants: ammo range positions finite; stripped in prod.|dev=true|debugging
+log-levels|Log levels|tools|debug info warn error with prod floor at warn; signal preserved noise cut.|floor=warn|logging
+repro-bug-report|Bug report format|tools|Steps expected actual environment build seed screenshots; reproducibility is kindness.|format=5|QA
+code-review-checklist|Review checklist|tools|Review checks traps catalog state resets dispose paths and evidence claims.|traps=true|reviews
+refactor-windows|Refactor windows|tools|Refactor only under green verify loops; behavior changes and cleanup never mix.|green=true|workflow
+dependency-discipline|Dependency minimalism|tools|Every dependency earns its place with a task it simplifies measurably.|justify=true|engineering
+asset-provenance|Asset provenance|tools|Every asset records source license and modification; provenance files ship with games.|manifest=true|licensing
+license-compat|License compatibility|tools|CC-BY needs attribution CC-NC blocks commercial ND blocks remixing; check at fetch.|check=feth|licensing
+attribution-file|Attribution files|tools|CREDITS.md lists every asset with license and link; shipped with the game.|file=credits|release
+version-stamp|Version stamps|tools|Visible version on title and ?v= in URLs; which build is this is a daily question.|visible=true|release
+backup-exports|Export backups|tools|Export critical configs and seeds as JSON snapshots alongside saves.|snapshot=true|persistence
+prompt-context-pack|Context packing|tools|Session context carries contract next actions and constraints; never lose the brief.|carry=true|workflow
+tool-sandbox-mindset|Sandbox safety|tools|Tests run destructive scenarios in sandboxes and temp copies never on originals.|sandbox=true|testing
+time-box-research|Research boxes|tools|Research stops at two agreeing sources plus local verification; research loops are procrastination.|2=sources|workflow
+report-template|Report templates|tools|Standard report: tier skills evidence timeline deferred items verdict.|template=true|communication
+celebrate-milestones|Milestone notes|tools|Record what worked well each build; positive patterns are reusable assets.|note=true|retrospective

@@ -1,0 +1,35 @@
+# universe seed — narrative micro-skills (35)
+one-sentence-theme|One-sentence theme|narrative|Every game states its theme in one sentence; scenes and mechanics echo it.|echo=true|narrative design
+show-dont-tell|Show don't tell|narrative|Props and events carry story; codex entries are for the curious not the required.|props=first|environmental narrative
+lore-density|Lore density|narrative|One lore beat per 5 minutes of play; lore dumps are museums not games.|rate=1/5min|pacing
+dialogue-brevity|Dialogue brevity|narrative|Lines under 15 words for gameplay dialogue; longer only for deliberate monologues.|max=15|dialogue writing
+dialogue-choices-consequence|Choice consequence|narrative|Choices change visible state within 10 minutes or they are flavor not choice.|window=10min|branching
+voice-consistency|Character voice|narrative|Each character has a voice card: rhythm vocabulary quirks; dialogue reads as them.|card=1|dialogue writing
+quest-objective-clarity|Quest clarity|narrative|Objectives answer what where why in one line; confusion is not depth.|3-answers=true|quests
+quest-reward-voice|Reward voice|narrative|Reward lines carry story tone; never bare plus-50-XP announcements.|tone=story|quests
+naming-conventions|Naming systems|narrative|Names follow world linguistics: consistent prefixes roots suffixes across places and items.|system=consistent|world building
+item-descriptions|Item flavor|narrative|Descriptions give use plus one story hook; every item is a story opportunity.|hook=1|items
+boss-intro-monologue|Boss intros|narrative|Under 3 lines or none; bosses speak through action first.|max=3|bosses
+ending-variation|Endings|narrative|Endings reflect major choices with one variation axis minimum; earn the credits.|axis=1|endings
+tension-release-curve|Tension curves|narrative|Narrative intensity follows gameplay intensity curves; story peaks at mechanical peaks.|sync=true|pacing
+mystery-hook-rule|Mystery hooks|narrative|Plant questions before answers by at least one act; answers without setup are noise.|lead=act|story structure
+dialogue-timing-read|Reading time|narrative|Dialogue display time equals word count times 300ms minimum; auto-advance respects readers.|ms=300|dialogue
+subtitle-accessibility|Subtitle quality|narrative|Speaker labels colors and size options; subtitles are a feature not a patch.|options=true|accessibility
+codex-structure|Codex design|narrative|Codex entries unlock from play and sort by theme; lore is collected not dumped.|unlock=true|lore
+silent-protagonist|Silent protagonists|narrative|Silence is a choice with strong environmental writing support; else give the hero words.|support=env|heroes
+companion-commentary|Companion lines|narrative|Companions comment on discoveries with 2-3 line pools rotating; chatter with restraint.|pool=3|companions
+environmental-humor|Environmental humor|narrative|One small joke per area in prop form; humor humanizes worlds.|one=1|tone
+stakes-establishment|Stakes|narrative|Establish what is lost if the player fails within the first act; abstract stakes do not motivate.|act1=true|structure
+villain-logic|Villain logic|narrative|Antagonists need understandable logic from their frame; evil-for-evil reads thin.|logic=true|characters
+npc-everyday|NPC depth|narrative|NPCs want one thing and fear one thing; dialogue reveals both in three lines.|want/fear|characters
+world-consistency-rules|World rules|narrative|Define 3-5 world rules and never break them; magic systems especially need constraints.|rules=4|world building
+lore-through-gameplay|Lore in mechanics|narrative|Mechanics tell story: currency systems factions and damage types encode lore.|mechanics=true|integration
+pacing-chapter-beats|Chapter beats|narrative|Chapters open with a question and close with a change; 20-40 minutes each.|length=30min|structure
+backstory-efficiency|Backstory economy|narrative|Backstory arrives in 3-5 fragments during play; prologues are optional reading.|fragments=4|structure
+emotional-peaks|Emotional peaks|narrative|One emotional peak per act aligned with a mechanical peak: boss loss discovery.|align=true|pacing
+ending-earned|Earned endings|narrative|Endings require demonstrated mastery or choice weight; participation trophies read hollow.|earned=true|endings
+new-game-plus-voice|New game plus|narrative|NG+ adds narrative layer: changed dialogue new scenes; stat scaling alone is lazy.|layer=story|retention
+credits-voice|Credits tone|narrative|Credits include asset attribution and one warm closing line in the game voice.|warm=true|credits
+data-privacy-tone|Save data tone|narrative|Save and settings copy reassures: what is stored where; trust is tone too.|reassure=true|UX copy
+error-message-voice|Error voice|narrative|Errors explain recovery in human voice: Something slipped. Your save is safe.|recover=true|UX copy
+loading-screen-narrative|Loading narrative|narrative|Loading tips and art extend the world; technical jargon breaks immersion.|in-world=true|loading

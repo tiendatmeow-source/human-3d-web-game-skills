@@ -1,0 +1,36 @@
+# universe seed — art direction and style micro-skills (35)
+palette-anchor|Palette anchor|art|Every game picks one anchor hue plus one accent plus one neutral; the trio governs everything.|trio=3|art direction
+accent-discipline|Accent discipline|art|Accent colors mark interactive things only; decorative accents dilute meaning.|interactive=only|color
+mood-board-words|Mood words|art|Three mood words govern art reviews: if a frame violates them it is wrong.|words=3|art direction
+reference-board|Reference boards|art|Collect 5-8 real references before building; vibes without references drift.|count=6|preproduction
+shape-language|Shape language|art|Round reads friendly angular aggressive vertical noble; every asset obeys the language.|language=1|stylization
+value-structure|Value structure|art|Squint test: composition reads in grayscale values before any color detail.|squint=true|composition
+silhouette-hierarchy|Silhouette hierarchy|art|Hero silhouettes are unique; background silhouettes are simple; enemies read at glance.|unique=hero|design
+light-mood-lock|Lighting mood|art|Warm-cool contrast governs mood; flat lighting fails every style bar.|contrast=true|lighting
+color-script|Color scripts|art|Map area moods to palette shifts across the journey; emotion is designed in color.|shifts=areas|worlds
+material-story|Material choices|art|Materials encode world logic: wet metal decayed fabric polished stone; materials narrate.|narrate=true|materials
+telltale-flat-surface|Flat surface tell|art|Large untextured planes scream generated; break them with panels decals or noise.|break=true|anti-tells
+telltale-uniform-placement|Uniform placement tell|art|Perfect grids of identical props scream level editor; jitter position rotation scale.|jitter=true|anti-tells
+telltale-default-material|Default material tell|art|Unmodified three.js materials are the classic signature; always author parameters.|author=true|anti-tells
+telltale-purple-gradient|Purple gradient tell|art|Default blue-purple gradients scream template; gradients derive from the anchor palette.|derive=true|anti-tells
+telltale-exclamation|Exclamation tell|art|Excited copy with exclamation marks reads generated; calm confident voice reads human.|calm=true|anti-tells
+realistic-bar-check|Realistic bar|art|PBR materials IBL or 3-point light ACES tone map subtle post secondary motion; checklist enforced.|checklist=true|style bars
+stylized-family-lock|Stylized family|art|Pick cel painterly low-poly neon or retro and never mix families in one game.|one=family|style bars
+cel-band-count|Cel band count|art|2-4 lighting bands define the cel look; band count is the style dial.|bands=3|cel
+painterly-texture|Painterly texture|art|Brush variation baked into textures soft lighting desaturated bias; no hard speculars.|soft=true|painterly
+lowpoly-clean|Low-poly clean|art|Silhouette-perfect geometry flat palette AO baked; motion carries the life.|silhouette=1st|low-poly
+neon-vocabulary|Neon vocabulary|art|Dark base disciplined emissives wet reflections grid rain; one accent hue.|accent=1|neon
+retro-limits|Retro limits|art|Fixed resolution palette cap dithering chunky pixels everywhere including UI.|everywhere=true|retro
+consistency-frame|Consistency frame|art|Two areas side by side must read as one world; style drift accumulates quietly.|audit=true|reviews
+zoom-crop-audit|Zoom crop audit|art|2x crop of hero areas per review pass; flat crops cap visual scores at 6.|zoom=2x|reviews
+camera-path-budget|Camera path budget|art|80 percent of detail budget goes where cameras spend 80 percent of time.|0.8|budgeting
+rest-areas-visual|Visual rest|art|Quiet visual zones between detail peaks; detail needs contrast to read as detail.|rest=true|composition
+hero-prop-pedestal|Hero presentation|art|Hero assets get pedestal light and framing; presentation is part of the art.|pedestal=true|composition
+hud-from-palette|HUD palette|art|HUD derives from anchor palette; default browser blues fail the bar.|derive=true|UI art
+iconography-single-family|Icon family|art|One icon family one stroke weight across all UI; mixed sets scream template.|one=family|UI art
+typography-voice|Type voice|art|Display type carries personality; UI type carries legibility; never confuse their jobs.|split=true|typography
+motion-aesthetic|Motion aesthetic|art|Motion matches style: snappy for neon, soft for painterly, stepped for retro.|match=style|motion
+audio-visual-parity|AV parity|art|Audio brightness matches visual brightness; mismatched tone reads unpolished.|match=true|sound
+weather-mood|Weather mood|art|Weather is mood equipment: rain melancholy snow silence storm tension; choose deliberately.|choose=true|atmosphere
+vfx-shape-language|VFX shape language|art|Effects follow shape language: wedges for aggression puffs for softness; consistent grammar.|consistent=true|VFX
+final-frame-judge|Final frame judge|art|The game is judged in stills: pause anywhere and the frame should hold as art.|hold=true|quality bar

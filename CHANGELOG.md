@@ -1,5 +1,45 @@
 # Changelog — human-3d-web-game-skills
 
+## 7.0.0 — 2026-12-06 ("Universe Edition — models, motion, 1000+ cards")
+
+The modeling-and-animation edition: AI weakness in 3D modeling and animation
+is answered with deep skills, a dedicated `universe/` folder, two new plugin
+shelves, and a 1057-card micro-skill universe generated from curated seeds.
+
+### NEW FOLDER — `universe/` (plugins + skills together, per user request)
+- `skills/3d-modeling/` (8 deep): threejs-modeling-core (BufferGeometry/
+  Shape/Extrude/Lathe/Tube mastery + the model pipeline), hard-surface-modeling
+  (chamfer doctrine, 2-3-depth panels, fasteners, material zoning),
+  organic-modeling-code (lathe/parametric/displaced primitives, asymmetry
+  rules, characters, vegetation), model-detail-pass (the "trau chuot" ladder:
+  silhouette→surface→fasteners→function→wear with prop tiers + zoom crops),
+  procedural-model-generators (seeded building/tree/rock/kit generators),
+  weapon-vehicle-modeling (proportion tables, part hierarchies, first-person
+  presentation), character-modeling-code (proportions, joint pivots, eyes,
+  morph targets, costume shells), modeling-optimization (budgets, merge/
+  instance doctrine, LOD, audits).
+- `skills/animation/` (5 deep): animation-principles-code (the 12 principles
+  as parameter tables), skeletal-animation-threejs (Bones/SkinnedMesh/
+  AnimationMixer/clips/root-motion/dispose), procedural-animation (hit-reacts
+  first, two-bone IK, FABRIK, foot IK with plant phases + pelvis + tilt clamp,
+  spring chains, Verlet cloth), vfx-effect-systems (pooled emitters, event
+  contracts, timelines, budgets), choreography-timeline (beat sync ≤50ms,
+  camera language, the 3 mandatory sequences).
+- `plugins/` — the 225-recipe library moved/expanded: NEW shelves
+  `plugins-modeling.md` (45) + `plugins-animation.md` (45) → 315 total.
+
+### NEW — the 1000+ micro-skill universe (1057 generated)
+- `seed/` (18 domain files, 1057 reviewed one-line knowledge entries):
+  modeling 119, animation 110, gameplay 87, vfx 83, shader 69, math 66,
+  ui 56, worldgen 58, genre 72, audio 53, web 50, ai 44, art 35, perf 35,
+  qa 33, narrative 34, tools 25, access 25.
+- `build_universe.py` — deterministic generator: seed lines → SKILL.md cards
+  (frontmatter, knowledge, params, trigger, pack integration).
+- `validate_universe.py` — gate: ≥1000 cards, unique names, triggers present,
+  13 deep skills, 7 shelves ≥45 entries each. Status: ALL CHECKS PASS.
+- Research-grounded content (three.js geometry guides, procedural animation
+  IK/verlet sources) distilled into the seeds and deep skills.
+
 ## 6.0.0 — 2026-12-06 ("Ultimate Edition — ask, bar, floor, catch")
 
 The user-command edition #2: mandatory intake before building, defined
